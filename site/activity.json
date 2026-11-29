@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:48:27.366629+00:00",
+  "updated_at": "2026-11-29T02:01:09.050256+00:00",
   "events": [
     {
       "id": "28514651774",
@@ -23,6 +23,30 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "5da513acc8be4088878f88b0096909c9227f537f"
+      }
+    },
+    {
+      "id": "28564523999",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-11-27T02:01:07Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "9686b3f02340f4d4db08fc5f97cc2ca40b0fb2dd"
+      }
+    },
+    {
+      "id": "28541197906",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-11-27T02:00:54Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "28b661e54593ddf4e6d8e5583a935660d413ccf5"
       }
     },
     {
@@ -341,21 +365,6 @@
       }
     },
     {
-      "id": "21281457448",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T16:21:25Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.6.1",
-          "name": "xTerm v0.6.1"
-        }
-      }
-    },
-    {
       "id": "28362236953",
       "type": "PushEvent",
       "repo": {
@@ -514,18 +523,6 @@
       "payload": {
         "ref": "refs/heads/release/v0.5.1",
         "head": "8299b2c573d092f3eb18ac4c5d38da7078b8b7ca"
-      }
-    },
-    {
-      "id": "28240644179",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T18:04:54Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "db84298edb635e617d5b9659398a70f727e0ed89"
       }
     },
     {
