@@ -1,6 +1,388 @@
 {
-  "updated_at": "2026-11-30T19:42:24.232974+00:00",
+  "updated_at": "2026-12-02T02:00:56.585922+00:00",
   "events": [
+    {
+      "id": "21928934670",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T22:38:14Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.9.0",
+          "name": "xTerm v0.9.0"
+        }
+      }
+    },
+    {
+      "id": "21928091600",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T22:29:37Z",
+      "payload": {
+        "action": "merged",
+        "number": 30,
+        "pull_request": {
+          "number": 30
+        }
+      }
+    },
+    {
+      "id": "21927875970",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "stablyai/orca"
+      },
+      "created_at": "2026-12-01T22:27:28Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "21924647675",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:55:12Z",
+      "payload": {
+        "action": "opened",
+        "number": 30,
+        "pull_request": {
+          "number": 30
+        }
+      }
+    },
+    {
+      "id": "21922762684",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:36:47Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.8.0",
+          "name": "xTerm v0.8.0"
+        }
+      }
+    },
+    {
+      "id": "21922381086",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:33:08Z",
+      "payload": {
+        "action": "merged",
+        "number": 29,
+        "pull_request": {
+          "number": 29
+        }
+      }
+    },
+    {
+      "id": "21921242772",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:22:12Z",
+      "payload": {
+        "action": "opened",
+        "number": 29,
+        "pull_request": {
+          "number": 29
+        }
+      }
+    },
+    {
+      "id": "21916880542",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "ProjectLeonida/mandy"
+      },
+      "created_at": "2026-12-01T20:40:36Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "21877513875",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:50:08Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.4.1",
+          "name": "Qiskit Lab v0.4.1 - Runtime compatibility and DAM onboarding"
+        }
+      }
+    },
+    {
+      "id": "28865467527",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:47:30Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "1385d67fb831a0f38c5f277cc1a1fded4b66a7d0"
+      }
+    },
+    {
+      "id": "21877238802",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:47:29Z",
+      "payload": {
+        "action": "merged",
+        "number": 44,
+        "pull_request": {
+          "number": 44
+        }
+      }
+    },
+    {
+      "id": "21876827711",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:43:49Z",
+      "payload": {
+        "action": "opened",
+        "number": 44,
+        "pull_request": {
+          "number": 44
+        }
+      }
+    },
+    {
+      "id": "28852209106",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:43:24Z",
+      "payload": {
+        "ref": "release/v0.4.1",
+        "ref_type": "branch",
+        "description": "DAM starter kit for Quantum Lab, Qiskit Runtime and IBM Quantum Platform"
+      }
+    },
+    {
+      "id": "28876731988",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:38:00Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "03781c2620312d0930f80d5fce66da6602406128"
+      }
+    },
+    {
+      "id": "21871237070",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "anthropics/formal-math"
+      },
+      "created_at": "2026-12-01T13:51:40Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "21870481469",
+      "type": "ForkEvent",
+      "repo": {
+        "name": "shinyobjectz/raea"
+      },
+      "created_at": "2026-12-01T13:44:39Z",
+      "payload": {
+        "action": "forked"
+      }
+    },
+    {
+      "id": "21870462374",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "shinyobjectz/raea"
+      },
+      "created_at": "2026-12-01T13:44:32Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "21819017675",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T04:09:59Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.7.0",
+          "name": "xTerm v0.7.0"
+        }
+      }
+    },
+    {
+      "id": "28815854456",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T04:01:10Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "0b2f3c2e9dfe15826ab694a8ed099a85933fefb9"
+      }
+    },
+    {
+      "id": "21818439720",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T04:01:09Z",
+      "payload": {
+        "action": "merged",
+        "number": 28,
+        "pull_request": {
+          "number": 28
+        }
+      }
+    },
+    {
+      "id": "21818286219",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:59:06Z",
+      "payload": {
+        "action": "opened",
+        "number": 28,
+        "pull_request": {
+          "number": 28
+        }
+      }
+    },
+    {
+      "id": "28839796133",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:59:05Z",
+      "payload": {
+        "ref": "fix/opencode-ci-spacing",
+        "ref_type": "branch",
+        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
+      }
+    },
+    {
+      "id": "28841019405",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:54:50Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "86f3aa3b9e64f604f6acf07988d08a83f69e72f0"
+      }
+    },
+    {
+      "id": "21818009753",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:54:49Z",
+      "payload": {
+        "action": "merged",
+        "number": 27,
+        "pull_request": {
+          "number": 27
+        }
+      }
+    },
+    {
+      "id": "21817865355",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:52:45Z",
+      "payload": {
+        "action": "opened",
+        "number": 27,
+        "pull_request": {
+          "number": 27
+        }
+      }
+    },
+    {
+      "id": "28853639960",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:52:27Z",
+      "payload": {
+        "ref": "feat/opencode-support",
+        "ref_type": "branch",
+        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
+      }
+    },
+    {
+      "id": "21817783706",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:51:34Z",
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "number": 25,
+          "title": "Abrir y editar archivos de texto del Explorer en vi"
+        }
+      }
+    },
+    {
+      "id": "21817780023",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:51:29Z",
+      "payload": {
+        "action": "merged",
+        "number": 26,
+        "pull_request": {
+          "number": 26
+        }
+      }
+    },
     {
       "id": "28514651774",
       "type": "PushEvent",
@@ -65,54 +447,6 @@
       }
     },
     {
-      "id": "21406462990",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "Marvisak/VIctory"
-      },
-      "created_at": "2026-11-26T17:02:06Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "21405984129",
-      "type": "ForkEvent",
-      "repo": {
-        "name": "ProjectLeonidaL/leonida"
-      },
-      "created_at": "2026-11-26T16:56:55Z",
-      "payload": {
-        "action": "forked"
-      }
-    },
-    {
-      "id": "21405848593",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "ProjectLeonidaL/leonida"
-      },
-      "created_at": "2026-11-26T16:55:34Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "21393621841",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-26T14:48:29Z",
-      "payload": {
-        "action": "opened",
-        "number": 26,
-        "pull_request": {
-          "number": 26
-        }
-      }
-    },
-    {
       "id": "28531480439",
       "type": "CreateEvent",
       "repo": {
@@ -123,36 +457,6 @@
         "ref": "feat/issue-25-explorer-vi",
         "ref_type": "branch",
         "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "21393370428",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-26T14:45:56Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "number": 25,
-          "title": "Abrir y editar archivos de texto del Explorer en vi"
-        }
-      }
-    },
-    {
-      "id": "21392797114",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-26T14:40:05Z",
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "number": 25,
-          "title": "Abrir y editar archivos de texto del Explorer en vi"
-        }
       }
     },
     {
@@ -252,36 +556,6 @@
       }
     },
     {
-      "id": "21306132415",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:23:55Z",
-      "payload": {
-        "action": "merged",
-        "number": 35,
-        "pull_request": {
-          "number": 35
-        }
-      }
-    },
-    {
-      "id": "21306077530",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:23:22Z",
-      "payload": {
-        "action": "opened",
-        "number": 35,
-        "pull_request": {
-          "number": 35
-        }
-      }
-    },
-    {
       "id": "28357227563",
       "type": "CreateEvent",
       "repo": {
@@ -307,36 +581,6 @@
       }
     },
     {
-      "id": "21305102916",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:13:07Z",
-      "payload": {
-        "action": "merged",
-        "number": 34,
-        "pull_request": {
-          "number": 34
-        }
-      }
-    },
-    {
-      "id": "21305076757",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:12:51Z",
-      "payload": {
-        "action": "opened",
-        "number": 34,
-        "pull_request": {
-          "number": 34
-        }
-      }
-    },
-    {
       "id": "28421534401",
       "type": "CreateEvent",
       "repo": {
@@ -347,21 +591,6 @@
         "ref": "feat/day2-recording",
         "ref_type": "branch",
         "description": null
-      }
-    },
-    {
-      "id": "21283536089",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-11-25T16:39:26Z",
-      "payload": {
-        "action": "opened",
-        "number": 41,
-        "pull_request": {
-          "number": 41
-        }
       }
     },
     {
@@ -403,18 +632,6 @@
       }
     },
     {
-      "id": "28322943385",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T15:41:56Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "2b526e0974cc49c9c5bed7f646193163f3230ef1"
-      }
-    },
-    {
       "id": "28379490277",
       "type": "CreateEvent",
       "repo": {
@@ -428,43 +645,6 @@
       }
     },
     {
-      "id": "28263917547",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T02:03:26Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "cb6a87bd95eb256b89b97822a1655cf8a08b213f"
-      }
-    },
-    {
-      "id": "28302405214",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T02:03:04Z",
-      "payload": {
-        "ref": "docs/remote-mode-showcase",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28305494273",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-11-25T02:01:21Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "84fed6d4da3fd7a7d2ccdd14eb6bdee132b5b2f4"
-      }
-    },
-    {
       "id": "28370374974",
       "type": "PushEvent",
       "repo": {
@@ -475,183 +655,102 @@
         "ref": "refs/heads/main",
         "head": "c44db5064f72bb97a0da5f3487c9ab23695509c4"
       }
-    },
-    {
-      "id": "28266322047",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T01:55:35Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "2b066d17a84aa3fb816261cc91070b3ebe1eff84"
-      }
-    },
-    {
-      "id": "28262670135",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T01:48:56Z",
-      "payload": {
-        "ref": "refs/heads/feat/issue-18-remote-mode",
-        "head": "d96295df996a66147ae4e5dcd4ca8b5dafbb0254"
-      }
-    },
-    {
-      "id": "28290847185",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T01:46:49Z",
-      "payload": {
-        "ref": "feat/issue-18-remote-mode",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28248609947",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T18:13:27Z",
-      "payload": {
-        "ref": "refs/heads/release/v0.5.1",
-        "head": "8299b2c573d092f3eb18ac4c5d38da7078b8b7ca"
-      }
-    },
-    {
-      "id": "28293113374",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T14:45:11Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "4816799dff0532a684d34ac35c54c5401befc443"
-      }
-    },
-    {
-      "id": "28291421028",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T14:31:17Z",
-      "payload": {
-        "ref": "refs/heads/feat/issue-5-in-app-updates",
-        "head": "a0b5fc0d88b0e8fffbef6439195d8a7ca5ee9424"
-      }
-    },
-    {
-      "id": "28285209421",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T13:45:20Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "ce853237454fbbeafcd9583944eaf3c3baf99b15"
-      }
-    },
-    {
-      "id": "28284792267",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T13:41:57Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "e8a71262c5f3a885b8ab76f244df325f931536a7"
-      }
-    },
-    {
-      "id": "28283925510",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T13:35:12Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "d5ce1906963285a665b81dada771f2c47017b1fc"
-      }
-    },
-    {
-      "id": "28267535831",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T11:22:49Z",
-      "payload": {
-        "ref": "feat/issue-3-ssh-card",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28252629895",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T09:11:12Z",
-      "payload": {
-        "ref": "feat/issue-1-github-link",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28246042032",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-24T08:09:38Z",
-      "payload": {
-        "ref": "fix/issue-4-bob-artwork",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28250697001",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-23T22:49:43Z",
-      "payload": {
-        "ref": "main",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
     }
   ],
   "issue_events": [
     {
-      "id": "issue-5682656030",
+      "id": "issue-6731521210",
       "type": "PullRequestEvent",
       "repo": {
-        "name": "Qiskit/qiskit-ibm-runtime"
+        "name": "BrUn3y/xTerm"
       },
-      "created_at": "2026-11-26T17:46:55Z",
+      "created_at": "2026-12-01T22:29:38Z",
       "payload": {
         "action": "Updated",
-        "number": 3425,
+        "number": 30,
         "pull_request": {
-          "number": 3425,
-          "title": "Reject nan angles in rzz validation"
+          "number": 30,
+          "title": "Add Monolith themes, technical motion and persistent command history"
+        }
+      }
+    },
+    {
+      "id": "issue-6730945701",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:33:08Z",
+      "payload": {
+        "action": "Updated",
+        "number": 29,
+        "pull_request": {
+          "number": 29,
+          "title": "Add Antigravity, Gemini CLI icons and Dual AI activity (v0.8.0)"
+        }
+      }
+    },
+    {
+      "id": "issue-6609128699",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T21:01:22Z",
+      "payload": {
+        "action": "Updated",
+        "number": 41,
+        "pull_request": {
+          "number": 41,
+          "title": "Extend the contributor guide and publish a project roadmap"
+        }
+      }
+    },
+    {
+      "id": "issue-6723075116",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:47:29Z",
+      "payload": {
+        "action": "Updated",
+        "number": 44,
+        "pull_request": {
+          "number": 44,
+          "title": "chore: release Qiskit Lab v0.4.1"
+        }
+      }
+    },
+    {
+      "id": "issue-6712115133",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T04:01:09Z",
+      "payload": {
+        "action": "Updated",
+        "number": 28,
+        "pull_request": {
+          "number": 28,
+          "title": "test: estabilizar la comprobación de interlineado en macOS"
+        }
+      }
+    },
+    {
+      "id": "issue-6712038444",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T03:54:49Z",
+      "payload": {
+        "action": "Updated",
+        "number": 27,
+        "pull_request": {
+          "number": 27,
+          "title": "feat: soporte de OpenCode y corrección de TUI (v0.7.0)"
         }
       }
     },
@@ -661,7 +760,7 @@
       "repo": {
         "name": "BrUn3y/xTerm"
       },
-      "created_at": "2026-11-26T14:50:46Z",
+      "created_at": "2026-12-01T03:51:32Z",
       "payload": {
         "action": "Updated",
         "number": 25,
@@ -677,13 +776,29 @@
       "repo": {
         "name": "BrUn3y/xTerm"
       },
-      "created_at": "2026-11-26T14:50:46Z",
+      "created_at": "2026-12-01T03:51:30Z",
       "payload": {
         "action": "Updated",
         "number": 26,
         "pull_request": {
           "number": 26,
           "title": "feat: Abrir y editar archivos del Explorer en vi"
+        }
+      }
+    },
+    {
+      "id": "issue-5682656030",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "Qiskit/qiskit-ibm-runtime"
+      },
+      "created_at": "2026-11-26T17:46:55Z",
+      "payload": {
+        "action": "Updated",
+        "number": 3425,
+        "pull_request": {
+          "number": 3425,
+          "title": "Reject nan angles in rzz validation"
         }
       }
     },
@@ -732,102 +847,6 @@
         "issue": {
           "number": 31,
           "title": "[P2] Extend the Contributor Guide and Publish a Prioritized Project Roadmap"
-        }
-      }
-    },
-    {
-      "id": "issue-6609128699",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-11-25T16:39:26Z",
-      "payload": {
-        "action": "Updated",
-        "number": 41,
-        "pull_request": {
-          "number": 41,
-          "title": "Extend the contributor guide and publish a project roadmap"
-        }
-      }
-    },
-    {
-      "id": "issue-6608652541",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T16:13:59Z",
-      "payload": {
-        "action": "Updated",
-        "number": 24,
-        "pull_request": {
-          "number": 24,
-          "title": "Restore foreground harness detection for v0.6.1"
-        }
-      }
-    },
-    {
-      "id": "issue-6608329893",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T15:59:37Z",
-      "payload": {
-        "action": "Updated",
-        "number": 22,
-        "pull_request": {
-          "number": 22,
-          "title": "Update Buy Me a Coffee widget"
-        }
-      }
-    },
-    {
-      "id": "issue-6608434588",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T15:59:35Z",
-      "payload": {
-        "action": "Updated",
-        "number": 23,
-        "pull_request": {
-          "number": 23,
-          "title": "Load the support widget after parsing the page"
-        }
-      }
-    },
-    {
-      "id": "issue-6608215365",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T15:41:55Z",
-      "payload": {
-        "action": "Updated",
-        "number": 21,
-        "pull_request": {
-          "number": 21,
-          "title": "Document Remote Mode setup and add support widget"
-        }
-      }
-    },
-    {
-      "id": "issue-6595443484",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T02:03:25Z",
-      "payload": {
-        "action": "Updated",
-        "number": 20,
-        "pull_request": {
-          "number": 20,
-          "title": "Show the Remote Mode QR and phone view together"
         }
       }
     }

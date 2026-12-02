@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-11-23T03:00:19Z",
+  "updated_at": "2026-12-01T03:00:38Z",
   "source": "Published profile Strava widget",
   "source_url": "https://github.com/BrUn3y/Brun3y/blob/master/assets/strava-widget.svg",
   "activities": [
+    {
+      "title": "Walk",
+      "type": "Walk",
+      "date_label": "Nov 29",
+      "duration": "1h 5m",
+      "moving_time_seconds": 3900,
+      "distance_km": 8.25,
+      "heart_rate": "150 bpm",
+      "calories": "632 kcal"
+    },
+    {
+      "title": "Workout",
+      "type": "Workout",
+      "date_label": "Nov 28",
+      "duration": "52m 45s",
+      "moving_time_seconds": 3165,
+      "distance_km": null,
+      "heart_rate": "124 bpm",
+      "calories": "397 kcal"
+    },
     {
       "title": "Workout",
       "type": "Workout",
@@ -42,31 +62,11 @@
       "distance_km": null,
       "heart_rate": "126 bpm",
       "calories": "434 kcal"
-    },
-    {
-      "title": "Afternoon CrossFit",
-      "type": "Workout",
-      "date_label": "Nov 15",
-      "duration": "56m 36s",
-      "moving_time_seconds": 3396,
-      "distance_km": null,
-      "heart_rate": "145 bpm",
-      "calories": "573 kcal"
-    },
-    {
-      "title": "Workout",
-      "type": "Workout",
-      "date_label": "Nov 14",
-      "duration": "49m 0s",
-      "moving_time_seconds": 2940,
-      "distance_km": null,
-      "heart_rate": "144 bpm",
-      "calories": "496 kcal"
     }
   ],
   "summary": {
     "activity_count": 6,
-    "distance_km": 0,
-    "moving_time_seconds": 19407
+    "distance_km": 8.25,
+    "moving_time_seconds": 20136
   }
 }
