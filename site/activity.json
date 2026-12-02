@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-02T02:00:56.585922+00:00",
+  "updated_at": "2026-12-02T03:29:35.856072+00:00",
   "events": [
+    {
+      "id": "21946847469",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-02T02:04:54Z",
+      "payload": {
+        "action": "merged",
+        "number": 31,
+        "pull_request": {
+          "number": 31
+        }
+      }
+    },
+    {
+      "id": "21946819036",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-02T02:04:33Z",
+      "payload": {
+        "action": "opened",
+        "number": 31,
+        "pull_request": {
+          "number": 31
+        }
+      }
+    },
     {
       "id": "21928934670",
       "type": "ReleaseEvent",
@@ -432,21 +462,6 @@
       }
     },
     {
-      "id": "21410548544",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Qiskit/qiskit-ibm-runtime"
-      },
-      "created_at": "2026-11-26T17:46:55Z",
-      "payload": {
-        "action": "merged",
-        "number": 3425,
-        "pull_request": {
-          "number": 3425
-        }
-      }
-    },
-    {
       "id": "28531480439",
       "type": "CreateEvent",
       "repo": {
@@ -556,19 +571,6 @@
       }
     },
     {
-      "id": "28357227563",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:22:52Z",
-      "payload": {
-        "ref": "feat/day2-part2-recording",
-        "ref_type": "branch",
-        "description": null
-      }
-    },
-    {
       "id": "28410312974",
       "type": "PushEvent",
       "repo": {
@@ -658,6 +660,22 @@
     }
   ],
   "issue_events": [
+    {
+      "id": "issue-6735159929",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-02T02:04:54Z",
+      "payload": {
+        "action": "Updated",
+        "number": 31,
+        "pull_request": {
+          "number": 31,
+          "title": "Add Linux AppImage download buttons"
+        }
+      }
+    },
     {
       "id": "issue-6731521210",
       "type": "PullRequestEvent",
@@ -831,22 +849,6 @@
         "pull_request": {
           "number": 34,
           "title": "Add Day 2 recording to Schedule"
-        }
-      }
-    },
-    {
-      "id": "issue-6551347963",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-11-25T16:39:28Z",
-      "payload": {
-        "action": "Updated",
-        "number": 31,
-        "issue": {
-          "number": 31,
-          "title": "[P2] Extend the Contributor Guide and Publish a Prioritized Project Roadmap"
         }
       }
     }
