@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-02T03:29:35.856072+00:00",
+  "updated_at": "2026-12-03T08:11:00.001009+00:00",
   "events": [
+    {
+      "id": "22096749446",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "3kh0/portal-2"
+      },
+      "created_at": "2026-12-03T06:03:28Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "22035641546",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "ushieru/first-multimodal-ai-app"
+      },
+      "created_at": "2026-12-02T19:30:06Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "22023667590",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "jcstr/squeaky"
+      },
+      "created_at": "2026-12-02T17:28:43Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "28925417248",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-02T02:04:55Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "04423207fbf7b1a889e8e16c46e91a90e2f3f129"
+      }
+    },
     {
       "id": "21946847469",
       "type": "PullRequestEvent",
@@ -73,6 +118,30 @@
       }
     },
     {
+      "id": "28923202539",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T22:25:58Z",
+      "payload": {
+        "ref": "refs/heads/feat/antigravity-gemini",
+        "head": "46505b789abd344f5b49b804da1e83482084132f"
+      }
+    },
+    {
+      "id": "28943827075",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T22:21:03Z",
+      "payload": {
+        "ref": "refs/heads/feat/antigravity-gemini",
+        "head": "c2ff6c0f398ebaf22cfc47a1b0901adad4a6b308"
+      }
+    },
+    {
       "id": "21924647675",
       "type": "PullRequestEvent",
       "repo": {
@@ -88,6 +157,18 @@
       }
     },
     {
+      "id": "28984284287",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:55:11Z",
+      "payload": {
+        "ref": "refs/heads/feat/antigravity-gemini",
+        "head": "b40fdcae87665553c5759a92856178f606b56642"
+      }
+    },
+    {
       "id": "21922762684",
       "type": "ReleaseEvent",
       "repo": {
@@ -100,6 +181,18 @@
           "tag_name": "v0.8.0",
           "name": "xTerm v0.8.0"
         }
+      }
+    },
+    {
+      "id": "28965051158",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-01T21:33:10Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "af259b639dc41aef9dc949f8954396be99d6b44a"
       }
     },
     {
@@ -130,6 +223,18 @@
         "pull_request": {
           "number": 29
         }
+      }
+    },
+    {
+      "id": "28913127555",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T21:01:21Z",
+      "payload": {
+        "ref": "refs/heads/docs/issue-31-contributor-roadmap",
+        "head": "b2839db6efc2ed2eb949b7de82559f575c3967c6"
       }
     },
     {
@@ -223,6 +328,18 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "03781c2620312d0930f80d5fce66da6602406128"
+      }
+    },
+    {
+      "id": "28912315234",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-01T14:34:03Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "58948b56bdd4bf978009371d9c3ffab62417e1a8"
       }
     },
     {
@@ -414,6 +531,18 @@
       }
     },
     {
+      "id": "28918389741",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-01T02:01:35Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "f8ac5a5e890f80fe89652cf0c8eb74f1b651d708"
+      }
+    },
+    {
       "id": "28514651774",
       "type": "PushEvent",
       "repo": {
@@ -499,18 +628,6 @@
       }
     },
     {
-      "id": "28387221374",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-11-25T21:12:14Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "f757c4c02d4f2a74c9b9e176fe0562ae8b73242f"
-      }
-    },
-    {
       "id": "28427612559",
       "type": "PushEvent",
       "repo": {
@@ -520,66 +637,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "fe00c1657e55d83af8775c7628f29e1727b460df"
-      }
-    },
-    {
-      "id": "28412949510",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-11-25T21:02:30Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "5d1a5482294c65e1ca0a40df81deab6781fbd3b6"
-      }
-    },
-    {
-      "id": "28412693401",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-11-25T21:00:16Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "79234e3da5a62c7e736477fc50a1ead5c907b0e2"
-      }
-    },
-    {
-      "id": "28385050498",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-11-25T20:52:29Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "f325c0ec6d9eefc89dac77394ffe86deb8ccdd7d"
-      }
-    },
-    {
-      "id": "28411645329",
-      "type": "PushEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:23:56Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "9469d85d320e1be6ec701830e9735c6c4cc30ffb"
-      }
-    },
-    {
-      "id": "28410312974",
-      "type": "PushEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:13:09Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "a0a06ccbf0a2d76693eb3eef33ba33b26a0ab8fe"
       }
     },
     {
@@ -593,69 +650,6 @@
         "ref": "feat/day2-recording",
         "ref_type": "branch",
         "description": null
-      }
-    },
-    {
-      "id": "28362236953",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T16:14:00Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "1ed4edd3ec625c5ddb2273902efe1958c8a29a84"
-      }
-    },
-    {
-      "id": "28362125047",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T16:13:04Z",
-      "payload": {
-        "ref": "fix/harness-detection-v0.6.1",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28359569118",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T15:50:02Z",
-      "payload": {
-        "ref": "docs/update-bmc-profile",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28379490277",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-25T15:41:29Z",
-      "payload": {
-        "ref": "docs/remote-install-bmc",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28370374974",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-11-25T02:01:10Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "c44db5064f72bb97a0da5f3487c9ab23695509c4"
       }
     }
   ],
