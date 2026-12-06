@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-01T03:00:38Z",
+  "updated_at": "2026-12-06T14:31:07Z",
   "source": "Published profile Strava widget",
   "source_url": "https://github.com/BrUn3y/Brun3y/blob/master/assets/strava-widget.svg",
   "activities": [
+    {
+      "title": "Workout",
+      "type": "Workout",
+      "date_label": "Dec 05",
+      "duration": "56m 5s",
+      "moving_time_seconds": 3365,
+      "distance_km": null,
+      "heart_rate": "142 bpm",
+      "calories": "547 kcal"
+    },
+    {
+      "title": "Afternoon weight training",
+      "type": "Workout",
+      "date_label": "Dec 04",
+      "duration": "54m 50s",
+      "moving_time_seconds": 3290,
+      "distance_km": null,
+      "heart_rate": "120 bpm",
+      "calories": "385 kcal"
+    },
     {
       "title": "Walk",
       "type": "Walk",
@@ -42,31 +62,11 @@
       "distance_km": null,
       "heart_rate": "128 bpm",
       "calories": "333 kcal"
-    },
-    {
-      "title": "Workout",
-      "type": "Workout",
-      "date_label": "Nov 19",
-      "duration": "1h 9m",
-      "moving_time_seconds": 4140,
-      "distance_km": null,
-      "heart_rate": "159 bpm",
-      "calories": "839 kcal"
-    },
-    {
-      "title": "Morning workout",
-      "type": "Workout",
-      "date_label": "Nov 16",
-      "duration": "55m 46s",
-      "moving_time_seconds": 3346,
-      "distance_km": null,
-      "heart_rate": "126 bpm",
-      "calories": "434 kcal"
     }
   ],
   "summary": {
     "activity_count": 6,
     "distance_km": 8.25,
-    "moving_time_seconds": 20136
+    "moving_time_seconds": 19305
   }
 }
