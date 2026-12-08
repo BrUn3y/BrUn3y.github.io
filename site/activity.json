@@ -1,6 +1,534 @@
 {
-  "updated_at": "2026-12-07T20:09:56.045206+00:00",
+  "updated_at": "2026-12-08T19:01:02.685335+00:00",
   "events": [
+    {
+      "id": "22638342528",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "ANFAIA/QUMO"
+      },
+      "created_at": "2026-12-08T04:47:40Z",
+      "payload": {
+        "action": "merged",
+        "number": 123,
+        "pull_request": {
+          "number": 123
+        }
+      }
+    },
+    {
+      "id": "22634452790",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:59:06Z",
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "number": 52,
+          "title": "Match the Qiskit Lab website to the DAM visual style"
+        }
+      }
+    },
+    {
+      "id": "22634453706",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:59:04Z",
+      "payload": {
+        "action": "merged",
+        "number": 53,
+        "pull_request": {
+          "number": 53
+        }
+      }
+    },
+    {
+      "id": "22633519412",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:47:03Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 53
+        }
+      }
+    },
+    {
+      "id": "22632706075",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:36:25Z",
+      "payload": {
+        "action": "opened",
+        "number": 53,
+        "pull_request": {
+          "number": 53
+        }
+      }
+    },
+    {
+      "id": "22631115296",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:15:58Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "number": 52,
+          "title": "Match the Qiskit Lab website to the DAM visual style"
+        }
+      }
+    },
+    {
+      "id": "22631113271",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:15:55Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "number": 52,
+          "title": "Match the Qiskit Lab website to the DAM visual style"
+        }
+      }
+    },
+    {
+      "id": "22631087993",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:15:37Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "number": 51,
+          "title": "Enrich the DAM starter-kit listing and link the Qiskit Lab website"
+        }
+      }
+    },
+    {
+      "id": "22631087676",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:15:37Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "number": 51,
+          "title": "Enrich the DAM starter-kit listing and link the Qiskit Lab website"
+        }
+      }
+    },
+    {
+      "id": "22631087276",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:15:36Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "number": 51,
+          "title": "Enrich the DAM starter-kit listing and link the Qiskit Lab website"
+        }
+      }
+    },
+    {
+      "id": "22630558657",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:09:06Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "number": 50,
+          "title": "[P2] Report scientific results and artifact verification separately in DAM chat"
+        }
+      }
+    },
+    {
+      "id": "22630558400",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:09:06Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "number": 50,
+          "title": "[P2] Report scientific results and artifact verification separately in DAM chat"
+        }
+      }
+    },
+    {
+      "id": "22630558192",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:09:06Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "number": 50,
+          "title": "[P2] Report scientific results and artifact verification separately in DAM chat"
+        }
+      }
+    },
+    {
+      "id": "22630530712",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:08:44Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "number": 49,
+          "title": "[P1] Verify CHSH and QAOA artifact delivery from the installed DAM starter kit"
+        }
+      }
+    },
+    {
+      "id": "22630530468",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:08:44Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "number": 49,
+          "title": "[P1] Verify CHSH and QAOA artifact delivery from the installed DAM starter kit"
+        }
+      }
+    },
+    {
+      "id": "22629797538",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-08T02:59:32Z",
+      "payload": {
+        "action": "merged",
+        "number": 32,
+        "pull_request": {
+          "number": 32
+        }
+      }
+    },
+    {
+      "id": "22629780716",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-08T02:59:20Z",
+      "payload": {
+        "action": "opened",
+        "number": 32,
+        "pull_request": {
+          "number": 32
+        }
+      }
+    },
+    {
+      "id": "29536658302",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/dam"
+      },
+      "created_at": "2026-12-08T02:55:08Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "d013744e758c397a07b66e18d8f0e36c9b052e16"
+      }
+    },
+    {
+      "id": "22627729388",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:33:29Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 47
+        }
+      }
+    },
+    {
+      "id": "22627339512",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:28:17Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 45
+        }
+      }
+    },
+    {
+      "id": "22627299405",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:27:44Z",
+      "payload": {
+        "action": "opened",
+        "number": 48,
+        "pull_request": {
+          "number": 48
+        }
+      }
+    },
+    {
+      "id": "22627178657",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:26:14Z",
+      "payload": {
+        "action": "opened",
+        "number": 47,
+        "pull_request": {
+          "number": 47
+        }
+      }
+    },
+    {
+      "id": "22627109134",
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:25:19Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "number": 30,
+          "title": "[P2] Improve Hardware Execution, Credentials, and Job Recovery Guidance"
+        }
+      }
+    },
+    {
+      "id": "22626941492",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:23:12Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 41
+        }
+      }
+    },
+    {
+      "id": "22626877631",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:22:23Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 38
+        }
+      }
+    },
+    {
+      "id": "22626877429",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:18:01Z",
+      "payload": {
+        "action": "unlabeled",
+        "number": 38,
+        "pull_request": {
+          "number": 38
+        }
+      }
+    },
+    {
+      "id": "22626941004",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:17:46Z",
+      "payload": {
+        "action": "unlabeled",
+        "number": 41,
+        "pull_request": {
+          "number": 41
+        }
+      }
+    },
+    {
+      "id": "22627339524",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:17:34Z",
+      "payload": {
+        "action": "unlabeled",
+        "number": 45,
+        "pull_request": {
+          "number": 45
+        }
+      }
+    },
+    {
+      "id": "22626255538",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:14:36Z",
+      "payload": {
+        "action": "merged",
+        "number": 46,
+        "pull_request": {
+          "number": 46
+        }
+      }
+    },
+    {
+      "id": "22626100323",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:12:42Z",
+      "payload": {
+        "action": "opened",
+        "number": 46,
+        "pull_request": {
+          "number": 46
+        }
+      }
+    },
+    {
+      "id": "22625850973",
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "ANFAIA/QUMO"
+      },
+      "created_at": "2026-12-08T02:09:35Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "number": 123,
+          "title": "Show Quantum Platform-reported QPU usage in hardware results"
+        }
+      }
+    },
+    {
+      "id": "22626489408",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T01:48:52Z",
+      "payload": {
+        "action": "labeled",
+        "number": 45,
+        "pull_request": {
+          "number": 45
+        }
+      }
+    },
+    {
+      "id": "22624103415",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T01:48:52Z",
+      "payload": {
+        "action": "opened",
+        "number": 45,
+        "pull_request": {
+          "number": 45
+        }
+      }
+    },
+    {
+      "id": "22622620508",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "ANFAIA/QUMO"
+      },
+      "created_at": "2026-12-08T01:31:49Z",
+      "payload": {
+        "action": "opened",
+        "number": 123,
+        "pull_request": {
+          "number": 123
+        }
+      }
+    },
+    {
+      "id": "22622368321",
+      "type": "ForkEvent",
+      "repo": {
+        "name": "ANFAIA/QUMO"
+      },
+      "created_at": "2026-12-08T01:28:44Z",
+      "payload": {
+        "action": "forked"
+      }
+    },
+    {
+      "id": "22626529833",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-07T19:15:07Z",
+      "payload": {
+        "action": "labeled",
+        "number": 38,
+        "pull_request": {
+          "number": 38
+        }
+      }
+    },
     {
       "id": "29048264803",
       "type": "PushEvent",
@@ -96,36 +624,6 @@
       }
     },
     {
-      "id": "21946847469",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-02T02:04:54Z",
-      "payload": {
-        "action": "merged",
-        "number": 31,
-        "pull_request": {
-          "number": 31
-        }
-      }
-    },
-    {
-      "id": "21946819036",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-02T02:04:33Z",
-      "payload": {
-        "action": "opened",
-        "number": 31,
-        "pull_request": {
-          "number": 31
-        }
-      }
-    },
-    {
       "id": "29008883378",
       "type": "PushEvent",
       "repo": {
@@ -135,47 +633,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "a4a7ccd58116c681947d382ae4fca0316a7558d4"
-      }
-    },
-    {
-      "id": "21928934670",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T22:38:14Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.9.0",
-          "name": "xTerm v0.9.0"
-        }
-      }
-    },
-    {
-      "id": "21928091600",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T22:29:37Z",
-      "payload": {
-        "action": "merged",
-        "number": 30,
-        "pull_request": {
-          "number": 30
-        }
-      }
-    },
-    {
-      "id": "21927875970",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "stablyai/orca"
-      },
-      "created_at": "2026-12-01T22:27:28Z",
-      "payload": {
-        "action": "started"
       }
     },
     {
@@ -203,21 +660,6 @@
       }
     },
     {
-      "id": "21924647675",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T21:55:12Z",
-      "payload": {
-        "action": "opened",
-        "number": 30,
-        "pull_request": {
-          "number": 30
-        }
-      }
-    },
-    {
       "id": "28984284287",
       "type": "PushEvent",
       "repo": {
@@ -227,21 +669,6 @@
       "payload": {
         "ref": "refs/heads/feat/antigravity-gemini",
         "head": "b40fdcae87665553c5759a92856178f606b56642"
-      }
-    },
-    {
-      "id": "21922762684",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T21:36:47Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.8.0",
-          "name": "xTerm v0.8.0"
-        }
       }
     },
     {
@@ -257,448 +684,195 @@
       }
     },
     {
-      "id": "21922381086",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T21:33:08Z",
-      "payload": {
-        "action": "merged",
-        "number": 29,
-        "pull_request": {
-          "number": 29
-        }
-      }
-    },
-    {
-      "id": "21921242772",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T21:22:12Z",
-      "payload": {
-        "action": "opened",
-        "number": 29,
-        "pull_request": {
-          "number": 29
-        }
-      }
-    },
-    {
-      "id": "28913127555",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T21:01:21Z",
-      "payload": {
-        "ref": "refs/heads/docs/issue-31-contributor-roadmap",
-        "head": "b2839db6efc2ed2eb949b7de82559f575c3967c6"
-      }
-    },
-    {
-      "id": "21916880542",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "ProjectLeonida/mandy"
-      },
-      "created_at": "2026-12-01T20:40:36Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "21877513875",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:50:08Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.4.1",
-          "name": "Qiskit Lab v0.4.1 - Runtime compatibility and DAM onboarding"
-        }
-      }
-    },
-    {
-      "id": "28865467527",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:47:30Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "1385d67fb831a0f38c5f277cc1a1fded4b66a7d0"
-      }
-    },
-    {
-      "id": "21877238802",
+      "id": "22626505865",
       "type": "PullRequestEvent",
       "repo": {
         "name": "BrUn3y/qiskit_lab"
       },
-      "created_at": "2026-12-01T14:47:29Z",
+      "created_at": "2026-12-01T21:01:22Z",
       "payload": {
-        "action": "merged",
-        "number": 44,
+        "action": "labeled",
+        "number": 41,
         "pull_request": {
-          "number": 44
+          "number": 41
         }
-      }
-    },
-    {
-      "id": "21876827711",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:43:49Z",
-      "payload": {
-        "action": "opened",
-        "number": 44,
-        "pull_request": {
-          "number": 44
-        }
-      }
-    },
-    {
-      "id": "28852209106",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:43:24Z",
-      "payload": {
-        "ref": "release/v0.4.1",
-        "ref_type": "branch",
-        "description": "DAM starter kit for Quantum Lab, Qiskit Runtime and IBM Quantum Platform"
-      }
-    },
-    {
-      "id": "28876731988",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:38:00Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "03781c2620312d0930f80d5fce66da6602406128"
-      }
-    },
-    {
-      "id": "28912315234",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:34:03Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "58948b56bdd4bf978009371d9c3ffab62417e1a8"
-      }
-    },
-    {
-      "id": "21871237070",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "anthropics/formal-math"
-      },
-      "created_at": "2026-12-01T13:51:40Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "21870481469",
-      "type": "ForkEvent",
-      "repo": {
-        "name": "shinyobjectz/raea"
-      },
-      "created_at": "2026-12-01T13:44:39Z",
-      "payload": {
-        "action": "forked"
-      }
-    },
-    {
-      "id": "21870462374",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "shinyobjectz/raea"
-      },
-      "created_at": "2026-12-01T13:44:32Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "21819017675",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T04:09:59Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.7.0",
-          "name": "xTerm v0.7.0"
-        }
-      }
-    },
-    {
-      "id": "28815854456",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T04:01:10Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "0b2f3c2e9dfe15826ab694a8ed099a85933fefb9"
-      }
-    },
-    {
-      "id": "21818439720",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T04:01:09Z",
-      "payload": {
-        "action": "merged",
-        "number": 28,
-        "pull_request": {
-          "number": 28
-        }
-      }
-    },
-    {
-      "id": "21818286219",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:59:06Z",
-      "payload": {
-        "action": "opened",
-        "number": 28,
-        "pull_request": {
-          "number": 28
-        }
-      }
-    },
-    {
-      "id": "28839796133",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:59:05Z",
-      "payload": {
-        "ref": "fix/opencode-ci-spacing",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "28841019405",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:54:50Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "86f3aa3b9e64f604f6acf07988d08a83f69e72f0"
-      }
-    },
-    {
-      "id": "21818009753",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:54:49Z",
-      "payload": {
-        "action": "merged",
-        "number": 27,
-        "pull_request": {
-          "number": 27
-        }
-      }
-    },
-    {
-      "id": "21817865355",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:52:45Z",
-      "payload": {
-        "action": "opened",
-        "number": 27,
-        "pull_request": {
-          "number": 27
-        }
-      }
-    },
-    {
-      "id": "28853639960",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:52:27Z",
-      "payload": {
-        "ref": "feat/opencode-support",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "21817783706",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:51:34Z",
-      "payload": {
-        "action": "closed",
-        "issue": {
-          "number": 25,
-          "title": "Abrir y editar archivos de texto del Explorer en vi"
-        }
-      }
-    },
-    {
-      "id": "21817780023",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:51:29Z",
-      "payload": {
-        "action": "merged",
-        "number": 26,
-        "pull_request": {
-          "number": 26
-        }
-      }
-    },
-    {
-      "id": "28918389741",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-01T02:01:35Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "f8ac5a5e890f80fe89652cf0c8eb74f1b651d708"
-      }
-    },
-    {
-      "id": "28514651774",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-11-28T02:02:14Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "7379143c02edf423bb7504fca818f834a906f30c"
-      }
-    },
-    {
-      "id": "28564523999",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-11-27T02:01:07Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "9686b3f02340f4d4db08fc5f97cc2ca40b0fb2dd"
-      }
-    },
-    {
-      "id": "28541197906",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-11-27T02:00:54Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "28b661e54593ddf4e6d8e5583a935660d413ccf5"
-      }
-    },
-    {
-      "id": "28531480439",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-11-26T14:48:07Z",
-      "payload": {
-        "ref": "feat/issue-25-explorer-vi",
-        "ref_type": "branch",
-        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
       }
     }
   ],
   "issue_events": [
     {
-      "id": "issue-6735159929",
+      "id": "issue-6860183597",
       "type": "PullRequestEvent",
       "repo": {
-        "name": "BrUn3y/xTerm"
+        "name": "ANFAIA/QUMO"
       },
-      "created_at": "2026-12-02T02:04:54Z",
+      "created_at": "2026-12-08T04:47:40Z",
       "payload": {
         "action": "Updated",
-        "number": 31,
+        "number": 123,
         "pull_request": {
-          "number": 31,
-          "title": "Add Linux AppImage download buttons"
+          "number": 123,
+          "title": "Show Quantum Platform-reported QPU usage in hardware results"
         }
       }
     },
     {
-      "id": "issue-6731521210",
+      "id": "issue-6861647633",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:59:05Z",
+      "payload": {
+        "action": "Updated",
+        "number": 52,
+        "issue": {
+          "number": 52,
+          "title": "Match the Qiskit Lab website to the DAM visual style"
+        }
+      }
+    },
+    {
+      "id": "issue-6861924441",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:59:04Z",
+      "payload": {
+        "action": "Updated",
+        "number": 53,
+        "pull_request": {
+          "number": 53,
+          "title": "Match the Qiskit Lab website to the DAM visual style"
+        }
+      }
+    },
+    {
+      "id": "issue-6861642726",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:15:35Z",
+      "payload": {
+        "action": "Updated",
+        "number": 51,
+        "issue": {
+          "number": 51,
+          "title": "Enrich the DAM starter-kit listing and link the Qiskit Lab website"
+        }
+      }
+    },
+    {
+      "id": "issue-6861552550",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:09:05Z",
+      "payload": {
+        "action": "Updated",
+        "number": 50,
+        "issue": {
+          "number": 50,
+          "title": "[P2] Report scientific results and artifact verification separately in DAM chat"
+        }
+      }
+    },
+    {
+      "id": "issue-6861547703",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T03:08:43Z",
+      "payload": {
+        "action": "Updated",
+        "number": 49,
+        "issue": {
+          "number": 49,
+          "title": "[P1] Verify CHSH and QAOA artifact delivery from the installed DAM starter kit"
+        }
+      }
+    },
+    {
+      "id": "issue-6861415538",
       "type": "PullRequestEvent",
       "repo": {
         "name": "BrUn3y/xTerm"
       },
-      "created_at": "2026-12-01T22:29:38Z",
+      "created_at": "2026-12-08T02:59:32Z",
+      "payload": {
+        "action": "Updated",
+        "number": 32,
+        "pull_request": {
+          "number": 32,
+          "title": "Improve the xTerm landing page"
+        }
+      }
+    },
+    {
+      "id": "issue-6860959615",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:33:27Z",
+      "payload": {
+        "action": "Updated",
+        "number": 47,
+        "pull_request": {
+          "number": 47,
+          "title": "Document safe IBM Quantum submission and job recovery"
+        }
+      }
+    },
+    {
+      "id": "issue-6860430235",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:28:17Z",
+      "payload": {
+        "action": "Updated",
+        "number": 45,
+        "pull_request": {
+          "number": 45,
+          "title": "Document and verify built-in quantum experiments"
+        }
+      }
+    },
+    {
+      "id": "issue-6860979484",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:27:44Z",
+      "payload": {
+        "action": "Updated",
+        "number": 48,
+        "pull_request": {
+          "number": 48,
+          "title": "Add the tailored review checks for this repository"
+        }
+      }
+    },
+    {
+      "id": "issue-6551347678",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-08T02:26:16Z",
       "payload": {
         "action": "Updated",
         "number": 30,
-        "pull_request": {
+        "issue": {
           "number": 30,
-          "title": "Add Monolith themes, technical motion and persistent command history"
-        }
-      }
-    },
-    {
-      "id": "issue-6730945701",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T21:33:08Z",
-      "payload": {
-        "action": "Updated",
-        "number": 29,
-        "pull_request": {
-          "number": 29,
-          "title": "Add Antigravity, Gemini CLI icons and Dual AI activity (v0.8.0)"
+          "title": "[P2] Improve Hardware Execution, Credentials, and Job Recovery Guidance"
         }
       }
     },
@@ -708,141 +882,13 @@
       "repo": {
         "name": "BrUn3y/qiskit_lab"
       },
-      "created_at": "2026-12-01T21:01:22Z",
+      "created_at": "2026-12-08T02:23:12Z",
       "payload": {
         "action": "Updated",
         "number": 41,
         "pull_request": {
           "number": 41,
           "title": "Extend the contributor guide and publish a project roadmap"
-        }
-      }
-    },
-    {
-      "id": "issue-6723075116",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-01T14:47:29Z",
-      "payload": {
-        "action": "Updated",
-        "number": 44,
-        "pull_request": {
-          "number": 44,
-          "title": "chore: release Qiskit Lab v0.4.1"
-        }
-      }
-    },
-    {
-      "id": "issue-6712115133",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T04:01:09Z",
-      "payload": {
-        "action": "Updated",
-        "number": 28,
-        "pull_request": {
-          "number": 28,
-          "title": "test: estabilizar la comprobación de interlineado en macOS"
-        }
-      }
-    },
-    {
-      "id": "issue-6712038444",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:54:49Z",
-      "payload": {
-        "action": "Updated",
-        "number": 27,
-        "pull_request": {
-          "number": 27,
-          "title": "feat: soporte de OpenCode y corrección de TUI (v0.7.0)"
-        }
-      }
-    },
-    {
-      "id": "issue-6629003623",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:51:32Z",
-      "payload": {
-        "action": "Updated",
-        "number": 25,
-        "issue": {
-          "number": 25,
-          "title": "Abrir y editar archivos de texto del Explorer en vi"
-        }
-      }
-    },
-    {
-      "id": "issue-6629168886",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-01T03:51:30Z",
-      "payload": {
-        "action": "Updated",
-        "number": 26,
-        "pull_request": {
-          "number": 26,
-          "title": "feat: Abrir y editar archivos del Explorer en vi"
-        }
-      }
-    },
-    {
-      "id": "issue-5682656030",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Qiskit/qiskit-ibm-runtime"
-      },
-      "created_at": "2026-11-26T17:46:55Z",
-      "payload": {
-        "action": "Updated",
-        "number": 3425,
-        "pull_request": {
-          "number": 3425,
-          "title": "Reject nan angles in rzz validation"
-        }
-      }
-    },
-    {
-      "id": "issue-6613028138",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:23:55Z",
-      "payload": {
-        "action": "Updated",
-        "number": 35,
-        "pull_request": {
-          "number": 35,
-          "title": "Add Day 2 Part 2 recording"
-        }
-      }
-    },
-    {
-      "id": "issue-6612848984",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "Quantum-Guild-GDL/qiskit_fall_fest_gdl"
-      },
-      "created_at": "2026-11-25T20:13:08Z",
-      "payload": {
-        "action": "Updated",
-        "number": 34,
-        "pull_request": {
-          "number": 34,
-          "title": "Add Day 2 recording to Schedule"
         }
       }
     }
