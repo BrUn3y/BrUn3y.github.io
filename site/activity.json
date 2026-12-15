@@ -1,6 +1,255 @@
 {
-  "updated_at": "2026-12-14T02:01:01.350876+00:00",
+  "updated_at": "2026-12-15T02:00:54.937776+00:00",
   "events": [
+    {
+      "id": "23479210188",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:58:09Z",
+      "payload": {
+        "action": "merged",
+        "number": 38,
+        "pull_request": {
+          "number": 38
+        }
+      }
+    },
+    {
+      "id": "23478890508",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:54:30Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.11.0",
+          "name": "xTerm v0.11.0"
+        }
+      }
+    },
+    {
+      "id": "23478889098",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:54:27Z",
+      "payload": {
+        "action": "merged",
+        "number": 37,
+        "pull_request": {
+          "number": 37
+        }
+      }
+    },
+    {
+      "id": "23478229614",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:46:57Z",
+      "payload": {
+        "action": "opened",
+        "number": 38,
+        "pull_request": {
+          "number": 38
+        }
+      }
+    },
+    {
+      "id": "23477668776",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:40:47Z",
+      "payload": {
+        "action": "opened",
+        "number": 37,
+        "pull_request": {
+          "number": 37
+        }
+      }
+    },
+    {
+      "id": "23472020677",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:38:59Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.10.0",
+          "name": "xTerm v0.10.0"
+        }
+      }
+    },
+    {
+      "id": "23471939440",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:38:08Z",
+      "payload": {
+        "action": "merged",
+        "number": 36,
+        "pull_request": {
+          "number": 36
+        }
+      }
+    },
+    {
+      "id": "23471491092",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:33:18Z",
+      "payload": {
+        "action": "opened",
+        "number": 36,
+        "pull_request": {
+          "number": 36
+        }
+      }
+    },
+    {
+      "id": "23471223121",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:30:19Z",
+      "payload": {
+        "action": "merged",
+        "number": 35,
+        "pull_request": {
+          "number": 35
+        }
+      }
+    },
+    {
+      "id": "23470832744",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:26:04Z",
+      "payload": {
+        "action": "opened",
+        "number": 35,
+        "pull_request": {
+          "number": 35
+        }
+      }
+    },
+    {
+      "id": "23470693808",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:24:35Z",
+      "payload": {
+        "action": "merged",
+        "number": 34,
+        "pull_request": {
+          "number": 34
+        }
+      }
+    },
+    {
+      "id": "23470030123",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:17:27Z",
+      "payload": {
+        "action": "opened",
+        "number": 34,
+        "pull_request": {
+          "number": 34
+        }
+      }
+    },
+    {
+      "id": "23469829169",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:15:18Z",
+      "payload": {
+        "action": "merged",
+        "number": 33,
+        "pull_request": {
+          "number": 33
+        }
+      }
+    },
+    {
+      "id": "23438134419",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-14T19:22:25Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 56
+        }
+      }
+    },
+    {
+      "id": "23438129855",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-14T19:22:23Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 58
+        }
+      }
+    },
+    {
+      "id": "23438114241",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-14T19:22:15Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 57
+        }
+      }
+    },
+    {
+      "id": "30097277866",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-14T02:01:40Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "1e98df0b7774bc0fe30f4ba5f112ecb0a9413161"
+      }
+    },
     {
       "id": "30041265070",
       "type": "PushEvent",
@@ -37,36 +286,6 @@
       }
     },
     {
-      "id": "23187425630",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:41:28Z",
-      "payload": {
-        "action": "merged",
-        "number": 31,
-        "pull_request": {
-          "number": 31
-        }
-      }
-    },
-    {
-      "id": "23187366711",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:40:31Z",
-      "payload": {
-        "action": "opened",
-        "number": 31,
-        "pull_request": {
-          "number": 31
-        }
-      }
-    },
-    {
       "id": "29995847921",
       "type": "CreateEvent",
       "repo": {
@@ -92,33 +311,28 @@
       }
     },
     {
-      "id": "23187339734",
-      "type": "PullRequestEvent",
+      "id": "30117367447",
+      "type": "PushEvent",
       "repo": {
         "name": "BrUn3y/onto"
       },
-      "created_at": "2026-12-12T04:40:02Z",
+      "created_at": "2026-12-12T04:34:22Z",
       "payload": {
-        "action": "merged",
-        "number": 30,
-        "pull_request": {
-          "number": 30
-        }
+        "ref": "refs/heads/main",
+        "head": "32aff204d748f0eee26e0c0c2936ce73d1c0a568"
       }
     },
     {
-      "id": "23187277340",
-      "type": "PullRequestEvent",
+      "id": "30117251020",
+      "type": "CreateEvent",
       "repo": {
         "name": "BrUn3y/onto"
       },
-      "created_at": "2026-12-12T04:39:00Z",
+      "created_at": "2026-12-12T04:33:08Z",
       "payload": {
-        "action": "opened",
-        "number": 30,
-        "pull_request": {
-          "number": 30
-        }
+        "ref": "docs/onto-author-and-release",
+        "ref_type": "branch",
+        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
       }
     },
     {
@@ -210,6 +424,18 @@
       }
     },
     {
+      "id": "30116070073",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/onto"
+      },
+      "created_at": "2026-12-12T04:18:58Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "0d184255ba937d7fdf0c27a12671cda10922a696"
+      }
+    },
+    {
       "id": "29944219378",
       "type": "PushEvent",
       "repo": {
@@ -272,6 +498,18 @@
       }
     },
     {
+      "id": "30112035530",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/onto"
+      },
+      "created_at": "2026-12-12T03:30:43Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "93504ced427db5fdb0249d69165b31972711467f"
+      }
+    },
+    {
       "id": "29956310528",
       "type": "CreateEvent",
       "repo": {
@@ -309,43 +547,6 @@
       }
     },
     {
-      "id": "29893320907",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:50:12Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "323a7b815a6e6b62b328146069aedef6f1ae4a35"
-      }
-    },
-    {
-      "id": "29893139590",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:48:38Z",
-      "payload": {
-        "ref": "refs/heads/ship/deskathon-final",
-        "head": "baf49afa0831327d4f7500123dffa624b1743081"
-      }
-    },
-    {
-      "id": "29910994736",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:46:50Z",
-      "payload": {
-        "ref": "ship/deskathon-final",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
       "id": "29958322207",
       "type": "PushEvent",
       "repo": {
@@ -358,19 +559,6 @@
       }
     },
     {
-      "id": "29914646640",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:17:15Z",
-      "payload": {
-        "ref": "feat/onto-presentation-video",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
       "id": "29957442943",
       "type": "PushEvent",
       "repo": {
@@ -380,44 +568,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "66ddca0aa191308ad994401d35036a9cd90a7080"
-      }
-    },
-    {
-      "id": "29912606909",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:01:35Z",
-      "payload": {
-        "ref": "feat/onto-social-preview",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29918942169",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T20:52:37Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "e55f76e52e68d3175b807dc793bf0ab31b24bb85"
-      }
-    },
-    {
-      "id": "29886845650",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T20:51:28Z",
-      "payload": {
-        "ref": "feat/onto-provider-preview",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
       }
     },
     {
@@ -434,56 +584,6 @@
       }
     },
     {
-      "id": "29879745148",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T19:48:21Z",
-      "payload": {
-        "ref": "refs/heads/feat/deska-integration",
-        "head": "5ae28225851a95c2878489dde809f5ad9db596a4"
-      }
-    },
-    {
-      "id": "29907415230",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T19:08:05Z",
-      "payload": {
-        "ref": "feat/app-store-buttons",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29900432700",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T18:12:26Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "6558fac1cc079c8bb7448c5b130315b50155834c"
-      }
-    },
-    {
-      "id": "29886008371",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T17:56:26Z",
-      "payload": {
-        "ref": "ops/onto-gemini-browser-smoke",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
       "id": "29930797704",
       "type": "PushEvent",
       "repo": {
@@ -493,80 +593,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "53df66ad0ee9659645c4efcb100ee30172501581"
-      }
-    },
-    {
-      "id": "29882528267",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T17:10:00Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "42015c6ad396e02b3c055cb79e8aea17e18057ad"
-      }
-    },
-    {
-      "id": "29878885970",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T17:09:57Z",
-      "payload": {
-        "ref": "refs/heads/ops/onto-gemini-cloud-run",
-        "head": "be181d02377173a2f365f7413d27ae2a61ba5912"
-      }
-    },
-    {
-      "id": "29879953218",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T17:05:55Z",
-      "payload": {
-        "ref": "feat/private-pages-gemini",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29881361604",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T17:02:15Z",
-      "payload": {
-        "ref": "ops/onto-gemini-cloud-run",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29918989916",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T15:50:59Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "2058624b5ed8e1a7a3ef5ae6649dc57fba37180f"
-      }
-    },
-    {
-      "id": "29911728792",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T14:52:01Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "58e155993f91500b63c2ede3c8f16485625eb582"
       }
     },
     {
@@ -634,6 +660,102 @@
   ],
   "issue_events": [
     {
+      "id": "issue-7015839434",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:58:10Z",
+      "payload": {
+        "action": "Updated",
+        "number": 38,
+        "pull_request": {
+          "number": 38,
+          "title": "Add an English user guide to the xTerm website"
+        }
+      }
+    },
+    {
+      "id": "issue-7015752851",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:54:28Z",
+      "payload": {
+        "action": "Updated",
+        "number": 37,
+        "pull_request": {
+          "number": 37,
+          "title": "Release v0.11.0: Discord Rich Presence"
+        }
+      }
+    },
+    {
+      "id": "issue-7014817338",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:38:08Z",
+      "payload": {
+        "action": "Updated",
+        "number": 36,
+        "pull_request": {
+          "number": 36,
+          "title": "Prepare xTerm v0.10.0 release"
+        }
+      }
+    },
+    {
+      "id": "issue-7014716390",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:30:19Z",
+      "payload": {
+        "action": "Updated",
+        "number": 35,
+        "pull_request": {
+          "number": 35,
+          "title": "Support four terminal panes and scale harness activity effects"
+        }
+      }
+    },
+    {
+      "id": "issue-7014590598",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:24:35Z",
+      "payload": {
+        "action": "Updated",
+        "number": 34,
+        "pull_request": {
+          "number": 34,
+          "title": "Show both split panes in the sidebar and add the Pi logo"
+        }
+      }
+    },
+    {
+      "id": "issue-6959787214",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:15:19Z",
+      "payload": {
+        "action": "Updated",
+        "number": 33,
+        "pull_request": {
+          "number": 33,
+          "title": "feat: global running-agent counter and Discord presence plan"
+        }
+      }
+    },
+    {
       "id": "issue-6959901753",
       "type": "PullRequestEvent",
       "repo": {
@@ -682,22 +804,6 @@
       }
     },
     {
-      "id": "issue-6959787214",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-12T04:29:32Z",
-      "payload": {
-        "action": "Updated",
-        "number": 33,
-        "pull_request": {
-          "number": 33,
-          "title": "feat: global running-agent counter and Discord presence plan"
-        }
-      }
-    },
-    {
       "id": "issue-6959738599",
       "type": "PullRequestEvent",
       "repo": {
@@ -742,86 +848,6 @@
         "pull_request": {
           "number": 26,
           "title": "Add the Onto logo to the README"
-        }
-      }
-    },
-    {
-      "id": "issue-6959667915",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:18:57Z",
-      "payload": {
-        "action": "Updated",
-        "number": 25,
-        "pull_request": {
-          "number": 25,
-          "title": "Remove the photo disclaimer from the Gemini demo copy"
-        }
-      }
-    },
-    {
-      "id": "issue-6959625019",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:15:10Z",
-      "payload": {
-        "action": "Updated",
-        "number": 24,
-        "pull_request": {
-          "number": 24,
-          "title": "Expand the Onto footer with videos, GitHub, and agent credits"
-        }
-      }
-    },
-    {
-      "id": "issue-6959517056",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:04:17Z",
-      "payload": {
-        "action": "Updated",
-        "number": 23,
-        "pull_request": {
-          "number": 23,
-          "title": "Remove the tagline from the homepage header"
-        }
-      }
-    },
-    {
-      "id": "issue-6959358398",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T03:48:59Z",
-      "payload": {
-        "action": "Updated",
-        "number": 22,
-        "pull_request": {
-          "number": 22,
-          "title": "Keep Onto navigation visible on mobile"
-        }
-      }
-    },
-    {
-      "id": "issue-6959167556",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T03:30:42Z",
-      "payload": {
-        "action": "Updated",
-        "number": 21,
-        "pull_request": {
-          "number": 21,
-          "title": "Explain how providers would use Onto"
         }
       }
     }
