@@ -1,6 +1,139 @@
 {
-  "updated_at": "2026-12-16T02:37:24.129118+00:00",
+  "updated_at": "2026-12-16T17:32:44.069583+00:00",
   "events": [
+    {
+      "id": "23713265206",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T17:00:11Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.4.2",
+          "name": "Qiskit Lab v0.4.2 - Website refresh and experiment guides"
+        }
+      }
+    },
+    {
+      "id": "23713039743",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:58:15Z",
+      "payload": {
+        "action": "merged",
+        "number": 59,
+        "pull_request": {
+          "number": 59
+        }
+      }
+    },
+    {
+      "id": "23708608396",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:23:12Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 59
+        }
+      }
+    },
+    {
+      "id": "23708154700",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:19:35Z",
+      "payload": {
+        "action": "opened",
+        "number": 59,
+        "pull_request": {
+          "number": 59
+        }
+      }
+    },
+    {
+      "id": "23708037713",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:18:33Z",
+      "payload": {
+        "action": "merged",
+        "number": 48,
+        "pull_request": {
+          "number": 48
+        }
+      }
+    },
+    {
+      "id": "23707598842",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:15:29Z",
+      "payload": {
+        "action": "updated",
+        "pull_request": {
+          "number": 57
+        }
+      }
+    },
+    {
+      "id": "23707581905",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:15:17Z",
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "number": 30,
+          "title": "[P2] Improve Hardware Execution, Credentials, and Job Recovery Guidance"
+        }
+      }
+    },
+    {
+      "id": "23707595560",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:15:15Z",
+      "payload": {
+        "action": "merged",
+        "number": 47,
+        "pull_request": {
+          "number": 47
+        }
+      }
+    },
+    {
+      "id": "23707347736",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:13:40Z",
+      "payload": {
+        "action": "merged",
+        "number": 45,
+        "pull_request": {
+          "number": 45
+        }
+      }
+    },
     {
       "id": "23616314052",
       "type": "PullRequestEvent",
@@ -32,6 +165,19 @@
       }
     },
     {
+      "id": "30333800763",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T02:27:27Z",
+      "payload": {
+        "ref": "feat/b42-field-notes",
+        "ref_type": "branch",
+        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
+      }
+    },
+    {
       "id": "23480131616",
       "type": "PullRequestReviewEvent",
       "repo": {
@@ -60,6 +206,18 @@
       }
     },
     {
+      "id": "30340514837",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-15T02:08:19Z",
+      "payload": {
+        "ref": "refs/heads/dependabot/uv/python-compatible-b5f10af160",
+        "head": "33f92b5714fc102545980b2b91af3c901e41f6e5"
+      }
+    },
+    {
       "id": "23480083390",
       "type": "PullRequestEvent",
       "repo": {
@@ -72,6 +230,19 @@
         "pull_request": {
           "number": 40
         }
+      }
+    },
+    {
+      "id": "30332068704",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T02:07:48Z",
+      "payload": {
+        "ref": "feat/discord-open-agents",
+        "ref_type": "branch",
+        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
       }
     },
     {
@@ -118,6 +289,30 @@
       }
     },
     {
+      "id": "30329540475",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-12-15T02:01:12Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "040845035edd83e030833266747526728940ce52"
+      }
+    },
+    {
+      "id": "30339526842",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:58:11Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "05a3d41fc3faf1607227a7da77bc45f26b7f535b"
+      }
+    },
+    {
       "id": "23479210188",
       "type": "PullRequestEvent",
       "repo": {
@@ -148,6 +343,18 @@
       }
     },
     {
+      "id": "30330797886",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:54:28Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "80ff12624fbe0fcfb2f3101509bb85b348eb2883"
+      }
+    },
+    {
       "id": "23478889098",
       "type": "PullRequestEvent",
       "repo": {
@@ -160,6 +367,18 @@
         "pull_request": {
           "number": 37
         }
+      }
+    },
+    {
+      "id": "30330168628",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:47:10Z",
+      "payload": {
+        "ref": "refs/heads/release/v0.11.0",
+        "head": "f4070e89abda1a807705b3dd8deba6eefd1b86f0"
       }
     },
     {
@@ -206,6 +425,19 @@
       }
     },
     {
+      "id": "30329609994",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T01:40:46Z",
+      "payload": {
+        "ref": "release/v0.11.0",
+        "ref_type": "branch",
+        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
+      }
+    },
+    {
       "id": "23472020677",
       "type": "ReleaseEvent",
       "repo": {
@@ -218,6 +450,18 @@
           "tag_name": "v0.10.0",
           "name": "xTerm v0.10.0"
         }
+      }
+    },
+    {
+      "id": "30322170054",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:38:09Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "87d68d2ac32736fd2fb1322d4c21504967650850"
       }
     },
     {
@@ -321,6 +565,18 @@
       }
     },
     {
+      "id": "30330472759",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:20:21Z",
+      "payload": {
+        "ref": "refs/heads/feat/split-pane-card-pi-logo",
+        "head": "feb4455b342810383c044b654b851d26cc91fb63"
+      }
+    },
+    {
       "id": "23470030123",
       "type": "PullRequestEvent",
       "repo": {
@@ -333,6 +589,18 @@
         "pull_request": {
           "number": 34
         }
+      }
+    },
+    {
+      "id": "30321690961",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-15T00:15:19Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "a6c2abd48272105094134090faab065214d223fb"
       }
     },
     {
@@ -393,18 +661,6 @@
       }
     },
     {
-      "id": "30097277866",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-14T02:01:40Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "1e98df0b7774bc0fe30f4ba5f112ecb0a9413161"
-      }
-    },
-    {
       "id": "30203917038",
       "type": "PushEvent",
       "repo": {
@@ -414,42 +670,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "40b84c66fa8e4fa02daf4232f96c12602c4bc0b2"
-      }
-    },
-    {
-      "id": "30041265070",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-13T02:01:10Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "9b88f46c6f6251c634ee457a0f29c8845e467ff7"
-      }
-    },
-    {
-      "id": "23239837553",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "pafolol/oswi"
-      },
-      "created_at": "2026-12-12T20:40:04Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "29995847921",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:40:30Z",
-      "payload": {
-        "ref": "feat/onto-mobile-menu",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
       }
     },
     {
@@ -476,208 +696,105 @@
         "ref_type": "branch",
         "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
       }
-    },
-    {
-      "id": "29948340295",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:24:41Z",
-      "payload": {
-        "ref": "docs/readme-github-actions",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29948124086",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:22:16Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "2588f784b2093efb2db154e4d87bf33d26290740"
-      }
-    },
-    {
-      "id": "29995228413",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:19:53Z",
-      "payload": {
-        "ref": "docs/readme-onto-logo",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "30116070073",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:18:58Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "0d184255ba937d7fdf0c27a12671cda10922a696"
-      }
-    },
-    {
-      "id": "29953152726",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:13:30Z",
-      "payload": {
-        "ref": "feat/onto-site-footer",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "30112035530",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T03:30:43Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "93504ced427db5fdb0249d69165b31972711467f"
-      }
-    },
-    {
-      "id": "29956310528",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T03:29:40Z",
-      "payload": {
-        "ref": "feat/onto-provider-how-it-works",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29984750790",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-12T02:03:22Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "298c615cb709359dcc04e764e999ed79517e5831"
-      }
-    },
-    {
-      "id": "29958322207",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:18:23Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "5ce77073264956f8b3b458c1f0525848e7a591ee"
-      }
-    },
-    {
-      "id": "29957442943",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T21:02:46Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "66ddca0aa191308ad994401d35036a9cd90a7080"
-      }
-    },
-    {
-      "id": "30063994709",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T19:53:32Z",
-      "payload": {
-        "ref": "feat/manual-whatsapp-fallback",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29989436878",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T05:02:44Z",
-      "payload": {
-        "ref": "docs/onto-video",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29988289162",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T04:51:40Z",
-      "payload": {
-        "ref": "feat/local-quote-workflow",
-        "ref_type": "branch",
-        "description": "Onto turns a conversation into an editable project brief and helps homeowners compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo for Guadalajara and Zapopan with fictional providers."
-      }
-    },
-    {
-      "id": "29993359367",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-11T04:43:02Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "70f70b87e1f61cc56a88f80aa115f2d8dd9ab49f"
-      }
-    },
-    {
-      "id": "29977121443",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-11T02:01:23Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "0dd580fb4902c9d5e85d2beb32a3ed63da5fad56"
-      }
-    },
-    {
-      "id": "29977087661",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-11T02:01:02Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "294f0a6e865b798d914412a2e64255a09174782b"
-      }
     }
   ],
   "issue_events": [
+    {
+      "id": "issue-7057182796",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:58:15Z",
+      "payload": {
+        "action": "Updated",
+        "number": 59,
+        "pull_request": {
+          "number": 59,
+          "title": "Refresh Qiskit Lab to match the public DAM landing page"
+        }
+      }
+    },
+    {
+      "id": "issue-6860979484",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:18:33Z",
+      "payload": {
+        "action": "Updated",
+        "number": 48,
+        "pull_request": {
+          "number": 48,
+          "title": "Add the tailored review checks for this repository"
+        }
+      }
+    },
+    {
+      "id": "issue-6551347678",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:15:16Z",
+      "payload": {
+        "action": "Updated",
+        "number": 30,
+        "issue": {
+          "number": 30,
+          "title": "[P2] Improve Hardware Execution, Credentials, and Job Recovery Guidance"
+        }
+      }
+    },
+    {
+      "id": "issue-6860959615",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:15:15Z",
+      "payload": {
+        "action": "Updated",
+        "number": 47,
+        "pull_request": {
+          "number": 47,
+          "title": "Document safe IBM Quantum submission and job recovery"
+        }
+      }
+    },
+    {
+      "id": "issue-6860430235",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:13:41Z",
+      "payload": {
+        "action": "Updated",
+        "number": 45,
+        "pull_request": {
+          "number": 45,
+          "title": "Document and verify built-in quantum experiments"
+        }
+      }
+    },
+    {
+      "id": "issue-6609128699",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:08:56Z",
+      "payload": {
+        "action": "Updated",
+        "number": 41,
+        "pull_request": {
+          "number": 41,
+          "title": "Extend the contributor guide and publish a project roadmap"
+        }
+      }
+    },
     {
       "id": "issue-5736588250",
       "type": "PullRequestEvent",
@@ -771,102 +888,6 @@
         "pull_request": {
           "number": 37,
           "title": "Release v0.11.0: Discord Rich Presence"
-        }
-      }
-    },
-    {
-      "id": "issue-7014817338",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:38:08Z",
-      "payload": {
-        "action": "Updated",
-        "number": 36,
-        "pull_request": {
-          "number": 36,
-          "title": "Prepare xTerm v0.10.0 release"
-        }
-      }
-    },
-    {
-      "id": "issue-7014716390",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:30:19Z",
-      "payload": {
-        "action": "Updated",
-        "number": 35,
-        "pull_request": {
-          "number": 35,
-          "title": "Support four terminal panes and scale harness activity effects"
-        }
-      }
-    },
-    {
-      "id": "issue-7014590598",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:24:35Z",
-      "payload": {
-        "action": "Updated",
-        "number": 34,
-        "pull_request": {
-          "number": 34,
-          "title": "Show both split panes in the sidebar and add the Pi logo"
-        }
-      }
-    },
-    {
-      "id": "issue-6959787214",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:15:19Z",
-      "payload": {
-        "action": "Updated",
-        "number": 33,
-        "pull_request": {
-          "number": 33,
-          "title": "feat: global running-agent counter and Discord presence plan"
-        }
-      }
-    },
-    {
-      "id": "issue-6959901753",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:41:29Z",
-      "payload": {
-        "action": "Updated",
-        "number": 31,
-        "pull_request": {
-          "number": 31,
-          "title": "Add an accessible hamburger menu to the mobile homepage"
-        }
-      }
-    },
-    {
-      "id": "issue-6959886325",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/onto"
-      },
-      "created_at": "2026-12-12T04:40:02Z",
-      "payload": {
-        "action": "Updated",
-        "number": 30,
-        "pull_request": {
-          "number": 30,
-          "title": "Focus the About section on Onto"
         }
       }
     }
