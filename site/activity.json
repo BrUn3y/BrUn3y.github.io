@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-17T02:01:05.334979+00:00",
+  "updated_at": "2026-12-17T13:43:50.722774+00:00",
   "events": [
+    {
+      "id": "23832985766",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-17T13:02:18Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 60
+        }
+      }
+    },
+    {
+      "id": "30407164219",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-12-17T02:01:25Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "317a07a68b4f6588af79a7388fc27ead182bb80d"
+      }
+    },
     {
       "id": "23713265206",
       "type": "ReleaseEvent",
@@ -56,6 +82,18 @@
       }
     },
     {
+      "id": "30423322027",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:43:22Z",
+      "payload": {
+        "ref": "refs/heads/design/dam-landing-refresh",
+        "head": "93173586ddb8570b9b232c75de80956b99107891"
+      }
+    },
+    {
       "id": "23708608396",
       "type": "PullRequestReviewEvent",
       "repo": {
@@ -82,6 +120,31 @@
         "pull_request": {
           "number": 59
         }
+      }
+    },
+    {
+      "id": "30417160952",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:19:34Z",
+      "payload": {
+        "ref": "design/dam-landing-refresh",
+        "ref_type": "branch",
+        "description": "DAM starter kit for Quantum Lab, Qiskit Runtime and IBM Quantum Platform"
+      }
+    },
+    {
+      "id": "30417003258",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-16T16:18:34Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "4d7f0be8e2549263a2cf4059f60dc4a2cdfb3b7e"
       }
     },
     {
@@ -571,21 +634,6 @@
       }
     },
     {
-      "id": "23470832744",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:26:04Z",
-      "payload": {
-        "action": "opened",
-        "number": 35,
-        "pull_request": {
-          "number": 35
-        }
-      }
-    },
-    {
       "id": "30275124528",
       "type": "PushEvent",
       "repo": {
@@ -595,21 +643,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "8cd010b7187f3f8af4173eec4dd65d61584871d1"
-      }
-    },
-    {
-      "id": "23470693808",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:24:35Z",
-      "payload": {
-        "action": "merged",
-        "number": 34,
-        "pull_request": {
-          "number": 34
-        }
       }
     },
     {
@@ -625,21 +658,6 @@
       }
     },
     {
-      "id": "23470030123",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:17:27Z",
-      "payload": {
-        "action": "opened",
-        "number": 34,
-        "pull_request": {
-          "number": 34
-        }
-      }
-    },
-    {
       "id": "30321690961",
       "type": "PushEvent",
       "repo": {
@@ -649,35 +667,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "a6c2abd48272105094134090faab065214d223fb"
-      }
-    },
-    {
-      "id": "23469829169",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:15:18Z",
-      "payload": {
-        "action": "merged",
-        "number": 33,
-        "pull_request": {
-          "number": 33
-        }
-      }
-    },
-    {
-      "id": "23438134419",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-14T19:22:25Z",
-      "payload": {
-        "action": "created",
-        "pull_request": {
-          "number": 56
-        }
       }
     },
     {
