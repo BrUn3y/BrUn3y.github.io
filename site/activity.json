@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:43:50.722774+00:00",
+  "updated_at": "2026-12-18T02:00:55.161165+00:00",
   "events": [
     {
       "id": "23832985766",
@@ -13,6 +13,18 @@
         "pull_request": {
           "number": 60
         }
+      }
+    },
+    {
+      "id": "30444774976",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-17T02:01:34Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "43e16ce48f21729274d8f15da387bf5a728715b2"
       }
     },
     {
@@ -616,21 +628,6 @@
         "ref": "release/v0.10.0",
         "ref_type": "branch",
         "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "23471223121",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:30:19Z",
-      "payload": {
-        "action": "merged",
-        "number": 35,
-        "pull_request": {
-          "number": 35
-        }
       }
     },
     {
