@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-18T13:18:40.462330+00:00",
+  "updated_at": "2026-12-19T02:00:50.499044+00:00",
   "events": [
+    {
+      "id": "30553962699",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-18T02:01:50Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "1a7680d7fb1ba2ca8499f0b11ac21b6f21b00aae"
+      }
+    },
     {
       "id": "23832985766",
       "type": "PullRequestReviewEvent",
@@ -596,21 +608,6 @@
       "created_at": "2026-12-15T00:38:08Z",
       "payload": {
         "action": "merged",
-        "number": 36,
-        "pull_request": {
-          "number": 36
-        }
-      }
-    },
-    {
-      "id": "23471491092",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T00:33:18Z",
-      "payload": {
-        "action": "opened",
         "number": 36,
         "pull_request": {
           "number": 36
