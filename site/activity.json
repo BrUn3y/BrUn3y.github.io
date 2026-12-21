@@ -1,6 +1,93 @@
 {
-  "updated_at": "2026-12-21T02:01:00.055621+00:00",
+  "updated_at": "2026-12-21T16:08:14.150777+00:00",
   "events": [
+    {
+      "id": "24262924331",
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "BrUn3y/antigravity_cli_remote"
+      },
+      "created_at": "2026-12-21T14:19:29Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "number": 1,
+          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
+        }
+      }
+    },
+    {
+      "id": "24262004864",
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "BrUn3y/antigravity_cli_remote"
+      },
+      "created_at": "2026-12-21T14:12:01Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "number": 1,
+          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
+        }
+      }
+    },
+    {
+      "id": "24261162569",
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "BrUn3y/antigravity_cli_remote"
+      },
+      "created_at": "2026-12-21T14:05:05Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "number": 1,
+          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
+        }
+      }
+    },
+    {
+      "id": "24207021802",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/antigravity_cli_remote"
+      },
+      "created_at": "2026-12-21T04:41:08Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "number": 1,
+          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
+        }
+      }
+    },
+    {
+      "id": "24201918732",
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-21T03:23:38Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "number": 60,
+          "title": "fix: read plural node counts in QAOA requests"
+        }
+      }
+    },
+    {
+      "id": "30839670937",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-12-20T02:01:15Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "30e2f5eb3ee6a00ba928957bf5b3e7ba4cb05364"
+      }
+    },
     {
       "id": "24048339341",
       "type": "WatchEvent",
@@ -415,21 +502,6 @@
       }
     },
     {
-      "id": "23479985387",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T02:06:41Z",
-      "payload": {
-        "action": "merged",
-        "number": 39,
-        "pull_request": {
-          "number": 39
-        }
-      }
-    },
-    {
       "id": "30285116400",
       "type": "CreateEvent",
       "repo": {
@@ -440,21 +512,6 @@
         "ref": "docs/discord-agent-count",
         "ref_type": "branch",
         "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "23479967445",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T02:06:30Z",
-      "payload": {
-        "action": "opened",
-        "number": 39,
-        "pull_request": {
-          "number": 39
-        }
       }
     },
     {
@@ -482,36 +539,6 @@
       }
     },
     {
-      "id": "23479210188",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T01:58:09Z",
-      "payload": {
-        "action": "merged",
-        "number": 38,
-        "pull_request": {
-          "number": 38
-        }
-      }
-    },
-    {
-      "id": "23478890508",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T01:54:30Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.11.0",
-          "name": "xTerm v0.11.0"
-        }
-      }
-    },
-    {
       "id": "30330797886",
       "type": "PushEvent",
       "repo": {
@@ -524,21 +551,6 @@
       }
     },
     {
-      "id": "23478889098",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T01:54:27Z",
-      "payload": {
-        "action": "merged",
-        "number": 37,
-        "pull_request": {
-          "number": 37
-        }
-      }
-    },
-    {
       "id": "30330168628",
       "type": "PushEvent",
       "repo": {
@@ -548,21 +560,6 @@
       "payload": {
         "ref": "refs/heads/release/v0.11.0",
         "head": "f4070e89abda1a807705b3dd8deba6eefd1b86f0"
-      }
-    },
-    {
-      "id": "23478229614",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T01:46:57Z",
-      "payload": {
-        "action": "opened",
-        "number": 38,
-        "pull_request": {
-          "number": 38
-        }
       }
     },
     {
@@ -666,6 +663,22 @@
     }
   ],
   "issue_events": [
+    {
+      "id": "issue-7148249377",
+      "type": "IssuesEvent",
+      "repo": {
+        "name": "BrUn3y/antigravity_cli_remote"
+      },
+      "created_at": "2026-12-21T14:19:29Z",
+      "payload": {
+        "action": "Updated",
+        "number": 1,
+        "issue": {
+          "number": 1,
+          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
+        }
+      }
+    },
     {
       "id": "issue-7057182796",
       "type": "PullRequestEvent",
@@ -839,22 +852,6 @@
         "pull_request": {
           "number": 38,
           "title": "Add an English user guide to the xTerm website"
-        }
-      }
-    },
-    {
-      "id": "issue-7015752851",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T01:54:28Z",
-      "payload": {
-        "action": "Updated",
-        "number": 37,
-        "pull_request": {
-          "number": 37,
-          "title": "Release v0.11.0: Discord Rich Presence"
         }
       }
     }
