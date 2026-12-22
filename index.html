@@ -34,8 +34,9 @@
     <link rel="canonical" href="https://brun3y.github.io/">
     <link rel="alternate" type="application/rss+xml" title="Brun3y's notes on Medium" href="https://medium.com/feed/@brun3y">
     <link rel="icon" type="image/svg+xml" href="site/assets/favicon.svg">
-    <link rel="stylesheet" href="site/style.css?v=featured-1">
+    <link rel="stylesheet" href="site/style.css?v=contributions-1">
     <script src="site/app.js?v=featured-1" defer></script>
+    <script src="site/contributions.js" defer></script>
     <script src="site/chat.js?v=2" defer></script>
     <script src="site/activity.js" defer></script>
     <script src="site/strava.js" defer></script>
@@ -59,6 +60,7 @@
           <nav class="main-nav" aria-label="Main navigation">
             <a class="nav-link active" href="#home" aria-current="location">Home<span>01</span></a>
             <a class="nav-link" href="#projects">Projects<span>02</span></a>
+            <a class="nav-link" href="#contributions">Contributions</a>
             <a class="nav-link" href="#events">Events</a>
             <a class="nav-link" href="#offline">Offline<span>03</span></a>
           </nav>
@@ -86,7 +88,8 @@
           </section>
           <nav class="directory retro-panel" aria-label="Personal directory">
             <div class="panel-title"><span>MY DIRECTORY</span><span aria-hidden="true">▤</span></div>
-            <a href="#projects"><span class="folder-icon" aria-hidden="true"></span> projects<span>10</span></a>
+            <a href="#projects"><span class="folder-icon" aria-hidden="true"></span> projects<span>13</span></a>
+            <a href="#contributions"><span class="folder-icon" aria-hidden="true"></span> contributions<span>↗</span></a>
             <a href="#writing"><span class="folder-icon" aria-hidden="true"></span> writing<span>02</span></a>
             <a href="#strava"><span class="folder-icon" aria-hidden="true"></span> strava<span>↗</span></a>
             <a href="#community"><span class="folder-icon" aria-hidden="true"></span> community<span>01</span></a>
@@ -173,8 +176,53 @@
           <div class="ticker" aria-label="Interests: artificial intelligence, quantum computing, open source, running, and heavy music"><div class="ticker-track" aria-hidden="true"><span>AGENTIC AI</span>✳<span>QUANTUM COMPUTING</span>✳<span>OPEN SOURCE</span>✳<span>RUNNING</span>✳<span>HEAVY MUSIC</span>✳<span>AGENTIC AI</span>✳<span>QUANTUM COMPUTING</span>✳<span>OPEN SOURCE</span>✳<span>RUNNING</span>✳<span>HEAVY MUSIC</span>✳</div></div>
           <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
             <div class="section-heading"><div><p class="eyebrow">02 / THINGS I HAVE BUILT</p><h2 id="projects-title">My project <span>folder.</span></h2></div><span class="section-sparkle" aria-hidden="true">✳</span></div>
-            <div class="project-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="all" aria-pressed="true">All <span>10</span></button><button type="button" class="filter" data-filter="ai" aria-pressed="false">AI agents</button><button type="button" class="filter" data-filter="quantum" aria-pressed="false">Quantum</button><button type="button" class="filter" data-filter="tools" aria-pressed="false">Tools</button></div><span class="project-count" id="project-count" role="status" aria-live="polite">10 files</span></div>
+            <div class="project-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="all" aria-pressed="true">All <span>13</span></button><button type="button" class="filter" data-filter="ai" aria-pressed="false">AI agents</button><button type="button" class="filter" data-filter="quantum" aria-pressed="false">Quantum</button><button type="button" class="filter" data-filter="tools" aria-pressed="false">Tools</button></div><span class="project-count" id="project-count" role="status" aria-live="polite">13 files</span></div>
             <div class="project-grid">
+              <article class="project-card" data-category="ai tools">
+                <a href="https://brun3y.github.io/onto/" target="_blank" rel="noopener noreferrer">
+                  <div class="project-art onto-art" aria-hidden="true">
+                    <span class="art-index">EXPERIMENT_011</span><span class="art-badge">SOLAR DEMO</span>
+                    <svg viewBox="0 0 300 160" fill="none" stroke="currentColor" stroke-width="3"><circle cx="205" cy="46" r="16"/><path d="M205 21v-8m0 66v-8m25-25h8m-66 0h8m43-18 6-6m-47 47 6-6m35 0 6 6m-47-47 6 6M72 93l68-53 68 53m-122-9v55h108V84m-90 12h71l-8 25h-71zm15 0-8 25m27-25-8 25m27-25-8 25m-48-13h71"/></svg>
+                    <span class="art-label">BRIEF → QUOTES → DECISION</span>
+                  </div>
+                  <div class="card-content">
+                    <div class="card-meta"><span>AI / HOME PROJECTS</span><span aria-hidden="true">↗</span></div>
+                    <h3>Onto</h3>
+                    <p>Turn a conversation into an editable project brief and compare quotes by price, timing, warranty, and exclusions. Try the residential solar demo with fictional providers.</p>
+                    <div class="tags"><span>TypeScript</span><span>Project scoping</span><span>Quote comparison</span></div>
+                  </div>
+                </a>
+              </article>
+              <article class="project-card" data-category="ai tools">
+                <a href="https://github.com/BrUn3y/antigravity_cli_remote" target="_blank" rel="noopener noreferrer">
+                  <div class="project-art terminal-art" aria-hidden="true">
+                    <span class="art-index">EXPERIMENT_012</span><span class="art-badge">FASTAPI + SSE</span>
+                    <div class="mini-terminal"><div class="mini-terminal-bar"><span>● ● ●</span> antigravity-remote</div><code><span>»</span> job queued<br><span>✓</span> agent connected<br><span>✓</span> stream: live</code></div>
+                    <span class="art-label">FROM SLACK TO THE SHELL</span>
+                  </div>
+                  <div class="card-content">
+                    <div class="card-meta"><span>AI AGENTS / INFRASTRUCTURE</span><span aria-hidden="true">↗</span></div>
+                    <h3>Antigravity CLI Remote</h3>
+                    <p>Run Google Antigravity CLI remotely through FastAPI, with Slack integration, cancellable jobs, live streaming, and scheduled runs.</p>
+                    <div class="tags"><span>Python</span><span>FastAPI</span><span>Slack</span></div>
+                  </div>
+                </a>
+              </article>
+              <article class="project-card" data-category="quantum tools">
+                <a href="https://github.com/BrUn3y/pqc-workshop" target="_blank" rel="noopener noreferrer">
+                  <div class="project-art security-art" aria-hidden="true">
+                    <span class="art-index">EXPERIMENT_013</span><span class="art-badge">LINUX LABS</span>
+                    <svg viewBox="0 0 300 160" fill="none" stroke="currentColor" stroke-width="3"><path d="M150 15c20 17 44 18 53 19v34c0 35-22 56-53 72-31-16-53-37-53-72V34c9-1 33-2 53-19Z"/><rect x="128" y="67" width="44" height="32" rx="3"/><path d="M136 67V55a14 14 0 0 1 28 0v12m-14 12v8M75 52H46m29 24H58m167-24h29m-29 24h17"/></svg>
+                    <span class="art-label">INVENTORY. TEST. MIGRATE.</span>
+                  </div>
+                  <div class="card-content">
+                    <div class="card-meta"><span>QUANTUM / SECURE INFRASTRUCTURE</span><span aria-hidden="true">↗</span></div>
+                    <h3>Post-Quantum Cryptography Workshop</h3>
+                    <p>Hands-on Linux labs for testing hybrid SSH and TLS key exchange and inventorying software support before a migration.</p>
+                    <div class="tags"><span>OpenSSH</span><span>OpenSSL</span><span>ML-KEM</span></div>
+                  </div>
+                </a>
+              </article>
               <article class="project-card" id="xterm" data-category="tools">
                 <a href="https://brun3y.github.io/xTerm/" target="_blank" rel="noopener noreferrer">
                   <div class="project-art xterm-art" aria-hidden="true">
@@ -200,8 +248,8 @@
                   <div class="card-content">
                     <div class="card-meta"><span>DEV TOOLS / TERMINAL</span><span aria-hidden="true">↗</span></div>
                     <h3>xTerm</h3>
-                    <p>An open-source desktop terminal with split panes, a file explorer, and live coding agent activity.</p>
-                    <div class="tags"><span>Electron</span><span>React</span><span>xterm.js</span></div>
+                    <p>An open-source desktop terminal with up to four panes, a file explorer, live agent activity, and optional Discord Rich Presence.</p>
+                    <div class="tags"><span>Electron</span><span>React</span><span>v0.11.0</span></div>
                   </div>
                 </a>
               </article>
@@ -217,7 +265,7 @@
                   <div class="card-content">
                     <div class="card-meta"><span>QUANTUM / DEV TOOLS</span><span aria-hidden="true">↗</span></div>
                     <h3>Qiskit Lab</h3>
-                    <p>Develop circuits, simulate locally, and explore IBM Quantum hardware. Keep every experiment in an HTML report.</p>
+                    <p>Build and simulate circuits in DAM, run hardware jobs through IBM Quantum Platform, and save results as HTML reports and versioned JSON receipts.</p>
                     <div class="tags"><span>Qiskit</span><span>OpenQASM</span><span>DAM</span></div>
                   </div>
                 </a>
@@ -246,6 +294,20 @@
             </div>
             <p class="ad-fineprint">* Actual side effects may include new rabbit holes and too many open tabs. These are my projects, not third-party ads.</p>
           </aside>
+          <section class="contributions section-pad" id="contributions" aria-labelledby="contributions-title">
+            <div class="section-heading"><div><p class="eyebrow">OPEN SOURCE / CONTRIBUTION LOG</p><h2 id="contributions-title">Contributions<span>.</span></h2></div><span class="section-sparkle" aria-hidden="true">✳</span></div>
+            <p class="contribution-intro">Pull requests I opened, issues I reported, and threads where I commented or reviewed in public repositories outside my GitHub account.</p>
+            <div class="contribution-filters" id="contribution-filters" hidden>
+              <label>Type <select id="contribution-type"><option value="all">All contributions</option><option value="pr">Pull requests</option><option value="issue">Issues</option><option value="participation">Comments &amp; reviews</option></select></label>
+              <label>Repository <select id="contribution-repo"><option value="all">All repositories</option></select></label>
+            </div>
+            <p class="contribution-status" id="contribution-status" role="status"></p>
+            <div class="contribution-grid" id="contribution-grid"></div>
+            <div class="contribution-actions">
+              <button class="bevel-button" id="contribution-more" type="button" hidden>Show more</button>
+              <a href="https://github.com/BrUn3y#js-contribution-activity" target="_blank" rel="noopener noreferrer">Full activity on GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
           <section class="events section-pad" id="events" aria-labelledby="events-title">
             <div class="section-heading"><h2 id="events-title">Events</h2></div>
             <article class="event-card retro-panel">

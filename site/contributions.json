@@ -1,0 +1,760 @@
+{
+  "entries": [
+    {
+      "repo": "ANFAIA/QUMO",
+      "number": 123,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-12-08T01:31:49Z",
+      "title": "Show Quantum Platform-reported QPU usage in hardware results"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 35,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-25T20:23:22Z",
+      "title": "Add Day 2 Part 2 recording"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 34,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-25T20:12:51Z",
+      "title": "Add Day 2 recording to Schedule"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 6134,
+      "kind": "participation",
+      "resource": "issue",
+      "state": "open",
+      "date": "2026-11-18T10:55:28Z",
+      "title": "Users with IBM Consulting Advantage model access can't use it as a provider in DAM"
+    },
+    {
+      "repo": "dam-agents/dam-starter-kits",
+      "number": 18,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-05T17:06:37Z",
+      "title": "Add Qiskit Lab starter kit to catalog.yaml"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 33,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-03T23:29:17Z",
+      "title": "Start Day 1 Part 1 at 1:00:00"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 32,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-03T23:27:26Z",
+      "title": "Add Day 1 recordings to Schedule"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 31,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-03T16:46:21Z",
+      "title": "Expand event gallery to 60 curated photos"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 30,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-11-03T16:24:09Z",
+      "title": "Add 40 curated event photos and an interactive gallery"
+    },
+    {
+      "repo": "nasa/earthdata-search",
+      "number": 2099,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2026-10-12T01:06:12Z",
+      "title": "Fixes typos in SWODLR access method and tooltip text"
+    },
+    {
+      "repo": "nasa/earthdata-search",
+      "number": 2098,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-10-12T01:02:01Z",
+      "title": "Fix typos in SWODLR access method and tooltip text"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 4264,
+      "kind": "participation",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-10-07T07:16:30Z",
+      "title": "UI - A closing dialog flashes different content before it fades out"
+    },
+    {
+      "repo": "microsoft/qdk",
+      "number": 3899,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-10-06T23:06:30Z",
+      "title": "Add notebook dependency completion coverage"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 4239,
+      "kind": "participation",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-10-03T07:12:18Z",
+      "title": "UI - Deleting another session switches to it and then leaves the user on an empty session"
+    },
+    {
+      "repo": "omnigent-ai/omnigent",
+      "number": 8902,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "open",
+      "date": "2026-10-02T23:37:46Z",
+      "title": "feat(harness): add IBM Bob native TUI integration"
+    },
+    {
+      "repo": "omnigent-ai/omnigent",
+      "number": 8882,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-10-02T21:28:30Z",
+      "title": "[Feature] Add IBM Bob Shell as a native TUI harness (bob-native)"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "number": 529,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "open",
+      "date": "2026-10-02T21:18:25Z",
+      "title": "feat(registry): add IBM Bob Shell to public catalog"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "number": 528,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2026-10-02T20:46:40Z",
+      "title": "feat(registry): add IBM Bob Shell to public catalog"
+    },
+    {
+      "repo": "omnigent-ai/omnigent",
+      "number": 8876,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-10-02T20:43:20Z",
+      "title": "[Feature] Add IBM Bob Shell as a native TUI harness (bob-native)"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "number": 527,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-10-02T20:40:31Z",
+      "title": "[Wishlist] Add IBM Bob Shell to the public CLI catalog"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 3426,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-10-02T19:58:05Z",
+      "title": "Expose timestamps in Session/Batch details()"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 3425,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-10-02T19:58:05Z",
+      "title": "Reject nan angles in rzz validation"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 4287,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-10-02T00:26:29Z",
+      "title": "fix(ui): keep active session when deleting another"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 4285,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-10-01T19:16:25Z",
+      "title": "fix(ui): keep dialog content through close animation"
+    },
+    {
+      "repo": "nasa/openmct",
+      "number": 6989,
+      "kind": "participation",
+      "resource": "issue",
+      "state": "open",
+      "date": "2026-09-28T16:57:34Z",
+      "title": "[Path Hover] Path hover popup sometimes doesn't disappear"
+    },
+    {
+      "repo": "generative-computing/mellea",
+      "number": 1676,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-24T23:16:08Z",
+      "title": "fix: add OpenAI adapter deregistration"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 29,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-16T23:46:51Z",
+      "title": "Dev"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 28,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-16T23:45:34Z",
+      "title": "feat: add speakers to timeline and registration countdown"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "number": 3930,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-14T04:27:57Z",
+      "title": "feat(cli): add IBM Bob runtime support"
+    },
+    {
+      "repo": "twitter/the-algorithm",
+      "number": 476,
+      "kind": "participation",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2026-09-14T03:07:02Z",
+      "title": "Fix typo on comment"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 27,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-09T17:31:58Z",
+      "title": "fix(timeline): remove '(Intro)' from IBM Quantum Platform session title"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 26,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-09T17:24:38Z",
+      "title": "feat: add speakers to Day 1 timeline sessions"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 25,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-09T17:07:05Z",
+      "title": "Dev"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 24,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-08T22:30:18Z",
+      "title": "feat: emphasize talk title above speaker name in timeline"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 23,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-08T22:24:44Z",
+      "title": "feat: add speaker roles for Eva, Jesús and Yra"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 22,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-08T22:16:59Z",
+      "title": "feat: speakers section — Jesús Rolón moved from organizers, add Yra Cano"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 21,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-08T22:05:43Z",
+      "title": "feat: add Claudia Zendejas Morales — talk title + speaker profile card"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 20,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-07T23:26:39Z",
+      "title": "chore: sync development into main"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 19,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-07T23:22:31Z",
+      "title": "fix: update speaker name to Claudia Zendejas Morales"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 18,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-07T17:58:25Z",
+      "title": "Improve web"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 17,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-07T16:29:33Z",
+      "title": "feat: rename Hackathon to Labs in nav and section"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 16,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-07T16:23:37Z",
+      "title": "feat: two-day schedule with tab switcher"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 15,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-07T16:18:45Z",
+      "title": "feat: add day two schedule"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 14,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-03T21:46:44Z",
+      "title": "feat: registration cards, schedule, nav logo, and copy updates"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 13,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-03T18:56:56Z",
+      "title": "feat: footer logos, map embed, and hero intro"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 12,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-03T18:01:32Z",
+      "title": "Venue card in home, event dates Oct 28-30, hours 9-2, AstraZeneca logo in footer"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 11,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-03T17:52:25Z",
+      "title": "Add event dates Oct 28-30 2026, venue card with map and disclaimer"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 10,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-09-03T17:25:09Z",
+      "title": "Development"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 9,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-26T22:36:24Z",
+      "title": "Scroll indicator"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 8,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-21T21:30:50Z",
+      "title": "Fix Register section nav highlight and ordering"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 7,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-21T21:10:20Z",
+      "title": "Add live Schedule timeline and Hackathon section"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 6,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-21T20:09:17Z",
+      "title": "Build out Qiskit Fall Fest GDL 2026 landing page (nav, sections, motion, social metadata)"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 5,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-21T18:19:29Z",
+      "title": "Fix ultrawide screen overflow and add IBM Plex Sans font"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 4,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-21T18:12:35Z",
+      "title": "Add animated gradient background with shading effect"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 3,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-20T22:30:55Z",
+      "title": "Add Google Analytics tracking"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 2,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-20T22:23:42Z",
+      "title": "Add Qiskit favicon to webpage"
+    },
+    {
+      "repo": "Quantum-Guild-GDL/qiskit_fall_fest_gdl",
+      "number": 1,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-08-20T19:27:04Z",
+      "title": "Add logos and improve responsive design"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 3375,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-08-19T17:20:02Z",
+      "title": "UI - Firewall notifications are not removed"
+    },
+    {
+      "repo": "dam-agents/dam",
+      "number": 3089,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-07-30T16:35:54Z",
+      "title": "UI - Click in save (Artifacts Sharing)"
+    },
+    {
+      "repo": "i-am-bee/beeai-framework",
+      "number": 1552,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-07-07T02:57:36Z",
+      "title": "docs: fix typos across docs, examples, and source comments"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 2995,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-07-02T22:47:56Z",
+      "title": "Fix typos in docstrings and comments"
+    },
+    {
+      "repo": "i-am-bee/beeai-framework",
+      "number": 1537,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-06-29T22:09:09Z",
+      "title": "GroqEmbeddingModel uses an invalid default and Groq has no embeddings API"
+    },
+    {
+      "repo": "i-am-bee/beeai-framework",
+      "number": 1536,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-06-29T22:04:29Z",
+      "title": "fix(adapters): raise a clear error for Groq embeddings"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 2972,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-06-29T05:02:28Z",
+      "title": "Several typos in source docstrings"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 2971,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-06-29T04:56:47Z",
+      "title": "Misleading constraint-validator names in NoiseLearnerOptions"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 2970,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-06-29T04:48:40Z",
+      "title": "Fix typos in docstrings"
+    },
+    {
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "number": 2969,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2026-06-29T04:32:32Z",
+      "title": "Fix misleading constraint-validator names in NoiseLearnerOptions"
+    },
+    {
+      "repo": "i-am-bee/beeai-framework",
+      "number": 1535,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-06-29T03:35:59Z",
+      "title": "Wikipedia language not forwarded"
+    },
+    {
+      "repo": "i-am-bee/beeai-framework",
+      "number": 1460,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2026-05-28T03:50:04Z",
+      "title": "Fix/duckduckgo backend parameter"
+    },
+    {
+      "repo": "i-am-bee/beeai-framework",
+      "number": 1459,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2026-05-27T22:19:13Z",
+      "title": "DuckDuckGoSearchTool Returns \"No Results Found\" - Possible Rate Limiting or Blocking"
+    },
+    {
+      "repo": "github-education-resources/PR-TalentLandMX",
+      "number": 416,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2023-04-12T20:34:32Z",
+      "title": "Create brun3y.md"
+    },
+    {
+      "repo": "github-education-resources/PR-TalentLandMX",
+      "number": 245,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "open",
+      "date": "2023-04-11T17:08:23Z",
+      "title": "Create Brun3y.md"
+    },
+    {
+      "repo": "github-education-resources/PR-TalentLandMX",
+      "number": 244,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2023-04-11T17:02:25Z",
+      "title": "New File brun3y.md"
+    },
+    {
+      "repo": "github-education-resources/PR-TalentLandMX",
+      "number": 242,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2023-04-11T15:52:41Z",
+      "title": "New File Brun3y.md 🤓"
+    },
+    {
+      "repo": "twitter/the-algorithm",
+      "number": 560,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2023-04-01T01:15:52Z",
+      "title": "Follow me on Twitter @Brun3y"
+    },
+    {
+      "repo": "qiskit-community/qiskit-translations",
+      "number": 993,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "merged",
+      "date": "2022-11-10T14:23:34Z",
+      "title": "Update LOCALIZATION_CONTRIBUTORS"
+    },
+    {
+      "repo": "carbon-design-system/carbon-tutorial",
+      "number": 10259,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2022-08-11T21:00:22Z",
+      "title": "V11 react step 1"
+    },
+    {
+      "repo": "carbon-design-system/carbon-tutorial",
+      "number": 10258,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2022-08-11T20:23:29Z",
+      "title": "feat(tutorial): complete step 2"
+    },
+    {
+      "repo": "carbon-design-system/carbon-tutorial",
+      "number": 10257,
+      "kind": "pr",
+      "resource": "pr",
+      "state": "closed",
+      "date": "2022-08-11T19:51:49Z",
+      "title": "feat(tutorial): complete step 1"
+    },
+    {
+      "repo": "m4heshd/whatsapp-desktop-dark",
+      "number": 203,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2020-04-22T20:51:08Z",
+      "title": "EACCES: permission denied, unlink"
+    },
+    {
+      "repo": "popcorntime/popcorntime",
+      "number": 237,
+      "kind": "participation",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2016-12-21T22:31:13Z",
+      "title": "Trakt authentification don't work"
+    },
+    {
+      "repo": "aws/aws-sdk-php-laravel",
+      "number": 70,
+      "kind": "participation",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2016-06-09T21:59:02Z",
+      "title": "SES Email Format <end>"
+    },
+    {
+      "repo": "aws/aws-sdk-php-laravel",
+      "number": 100,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2016-06-08T22:27:10Z",
+      "title": "SES problem with Send Email"
+    },
+    {
+      "repo": "mattlewis92/angular-bootstrap-calendar",
+      "number": 295,
+      "kind": "issue",
+      "resource": "issue",
+      "state": "closed",
+      "date": "2016-02-25T19:08:56Z",
+      "title": "I can't see the calendar"
+    }
+  ]
+}

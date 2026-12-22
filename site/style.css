@@ -376,6 +376,7 @@ main { min-width: 0; }
 .forge-art { background-color: #d1c0eb; }
 .terminal-art { background-color: #a9b4bc; color: #3d4b56; }
 .security-art { background-color: #c2d9cf; color: #33534b; }
+.onto-art { background-color: #dfedaa; color: #4b572c; }
 .strava-art { background-color: #ebc9b7; color: #78452f; }
 .skills-art { background-color: #e3e0c8; color: #655d3a; }
 .workflow-art { background-color: #bcd4e6; color: #23395b; }
@@ -443,6 +444,24 @@ main { min-width: 0; }
 .tags > span { padding: 3px 5px; background: #eeebf2; border: 1px solid #ded6e7; color: #75657f; font: 6px var(--mono); }
 .all-projects { display: flex; align-items: center; justify-content: center; gap: 15px; margin-top: 22px; font: 9px var(--mono); color: #786487; padding: 9px; }
 .all-projects:hover { background: #eee7f4; }
+.contributions { border-block: 1px solid var(--line); background: #f3eff7; }
+.contribution-intro { max-width: 62ch; margin-top: 12px; font-size: 13px; line-height: 1.6; color: #665971; }
+.contribution-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: 10px; margin-top: 19px; }
+.contribution-filters label { display: grid; gap: 6px; min-width: 0; font: 10px var(--mono); color: #51445f; }
+.contribution-filters select { width: 100%; min-height: 38px; padding: 6px 8px; border: 1px solid #afa0bf; background: #fcfbfd; color: var(--ink); font: 12px var(--sans); }
+.contribution-status { margin-block: 13px; font: 10px/1.6 var(--mono); color: #665971; }
+.contribution-status:empty { display: none; }
+.contribution-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr)); gap: 12px; }
+.contribution-card { min-width: 0; border: 1px solid #bfb6cb; box-shadow: 2px 2px #e1dae8; background: #fcfbfd; }
+.contribution-card > a { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; height: 100%; padding: 12px; overflow-wrap: anywhere; }
+.contribution-card > a:hover { background: #eee7f4; }
+.contribution-card h3 { font-size: 14px; line-height: 1.35; }
+.contribution-card p, .contribution-card time { color: #665971; font: 10px/1.5 var(--mono); }
+.contribution-card time { margin-top: auto; }
+.contribution-badge { padding: 4px 6px; font: 9px var(--mono); background: #e9e1f2; color: #4e3c62; }
+.contribution-badge[data-state="merged"] { background: #e1edb5; color: #3b4a21; }
+.contribution-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; font: 11px var(--mono); }
+.contribution-actions > a { text-decoration: underline; text-underline-offset: 3px; }
 .retro-ads { padding: 26px 34px 0; }
 .ad-label { display: flex; justify-content: space-between; gap: 10px; color: #9c8caa; font: 6px var(--mono); letter-spacing: .5px; margin-bottom: 9px; }
 .ad-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
@@ -773,7 +792,7 @@ main { min-width: 0; }
   .toolbar { padding: 12px 13px; gap: 10px; flex-wrap: wrap; }
   .wordmark { font-size: 30px; }
   .wordmark-star { font-size: 18px; }
-  .main-nav { order: 3; flex: 1 0 100%; margin: 5px 0 -2px; gap: 6px; }
+  .main-nav { order: 3; flex: 1 0 100%; flex-wrap: wrap; margin: 5px 0 -2px; gap: 6px; }
   .nav-link { flex: 1; justify-content: space-between; gap: 4px; padding: 8px 6px; font-size: 10px; border: 1px solid #d3cbdc; }
   .nav-link span { font-size: 7px; }
   .github-top { margin-left: auto; font-size: 9px; padding: 7px 10px; }
