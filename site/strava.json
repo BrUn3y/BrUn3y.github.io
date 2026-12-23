@@ -1,12 +1,22 @@
 {
-  "updated_at": "2026-12-20T03:00:44Z",
+  "updated_at": "2026-12-22T22:29:01Z",
   "source": "Published profile Strava widget",
   "source_url": "https://github.com/BrUn3y/Brun3y/blob/master/assets/strava-widget.svg",
   "activities": [
     {
       "title": "Workout",
       "type": "Workout",
-      "date_label": "Dec 19",
+      "date_label": "Dec 21, 2026",
+      "duration": "1h 19m",
+      "moving_time_seconds": 4740,
+      "distance_km": null,
+      "heart_rate": "130 bpm",
+      "calories": "663 kcal"
+    },
+    {
+      "title": "Workout",
+      "type": "Workout",
+      "date_label": "Dec 19, 2026",
       "duration": "1h 1m",
       "moving_time_seconds": 3660,
       "distance_km": null,
@@ -16,7 +26,7 @@
     {
       "title": "Workout",
       "type": "Workout",
-      "date_label": "Dec 18",
+      "date_label": "Dec 18, 2026",
       "duration": "52m 10s",
       "moving_time_seconds": 3130,
       "distance_km": null,
@@ -26,7 +36,7 @@
     {
       "title": "Workout",
       "type": "Workout",
-      "date_label": "Dec 11",
+      "date_label": "Dec 11, 2026",
       "duration": "49m 25s",
       "moving_time_seconds": 2965,
       "distance_km": null,
@@ -36,7 +46,7 @@
     {
       "title": "Run",
       "type": "Run",
-      "date_label": "Dec 06",
+      "date_label": "Dec 06, 2026",
       "duration": "53m 6s",
       "moving_time_seconds": 3186,
       "distance_km": 10.18,
@@ -46,27 +56,17 @@
     {
       "title": "Workout",
       "type": "Workout",
-      "date_label": "Dec 05",
+      "date_label": "Dec 05, 2026",
       "duration": "56m 5s",
       "moving_time_seconds": 3365,
       "distance_km": null,
       "heart_rate": "142 bpm",
       "calories": "547 kcal"
-    },
-    {
-      "title": "Afternoon weight training",
-      "type": "Workout",
-      "date_label": "Dec 04",
-      "duration": "54m 50s",
-      "moving_time_seconds": 3290,
-      "distance_km": null,
-      "heart_rate": "120 bpm",
-      "calories": "385 kcal"
     }
   ],
   "summary": {
     "activity_count": 6,
     "distance_km": 10.18,
-    "moving_time_seconds": 19596
+    "moving_time_seconds": 21046
   }
 }
