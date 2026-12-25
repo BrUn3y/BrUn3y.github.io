@@ -384,6 +384,7 @@ main { min-width: 0; }
 .qiskit-art { background-color: #f0d1d8; color: #49333e; }
 .qiskit-circuit { position: absolute; inset: 27px 0 20px; width: 100%; height: calc(100% - 47px); object-fit: contain; }
 .xterm-art { background-color: #efbfa5; color: #633928; }
+.heart-art { background-color: #10131f; color: #f5ecff; }
 .xterm-window {
   position: absolute;
   inset: 0;
@@ -494,6 +495,11 @@ main { min-width: 0; }
 .ad-mic { display: grid; place-items: center; flex-shrink: 0; width: 48px; height: 57px; background: #f0f9ff; border: 1px solid #3b82f6; color: #1e40af; box-shadow: 3px 3px #1e40af44; transform: rotate(-8deg); }
 .ad-mic svg { width: 36px; height: 43px; }
 .workflow-ad .ad-cta { background: linear-gradient(#dbeafe, #93c5fd); border-color: #3b82f6; color: #1e3a8a; box-shadow: inset 1px 1px #fff, inset -1px -1px #60a5fa, 2px 2px #1e40af44; }
+.heart-ad { color: #e9f4ff; border-color: #dcf686; background: radial-gradient(circle, #dcf68626 1px, transparent 1.5px) 0 0 / 14px 14px, linear-gradient(125deg, #171d33, #0d1120); box-shadow: inset 0 0 0 1px #dcf68655, 2px 2px 0 #a193b4; }
+.heart-ad .ad-message strong { font-size: 20px; color: #fff; text-shadow: 0 0 7px #ff5d738c, 1px 2px #7a1020; }
+.ad-heart { display: grid; place-items: center; flex-shrink: 0; width: 48px; height: 57px; background: #10131f; border: 1px solid #dcf686; color: #ff5d73; box-shadow: 3px 3px #dcf68644; transform: rotate(-8deg); }
+.ad-heart svg { width: 38px; height: 38px; }
+.heart-ad .ad-cta { background: linear-gradient(#eefbc0, #dcf686); border-color: #b9d95e; color: #2c3d12; box-shadow: inset 1px 1px #fff, inset -1px -1px #a8c94e, 2px 2px #ff5d7344; }
 .guild-ad { display: flex; align-items: center; justify-content: center; gap: 23px; margin: 0 34px 30px; padding: 17px 15px; color: #faf0ce; border: 2px solid #9b673d; background: radial-gradient(circle, #ffeabd18 1px, transparent 1.5px) 0 0 / 9px 9px, linear-gradient(110deg, #77503c, #ac7345); box-shadow: inset 0 0 0 1px #f1c58c, 2px 2px #c3b1b1; }
 .guild-ad-symbol { font-size: 44px; line-height: 1; color: #e2e9a0; }
 .guild-ad > div > span { display: block; font: 6px var(--mono); letter-spacing: .5px; }
