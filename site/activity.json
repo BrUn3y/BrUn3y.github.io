@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T02:00:50.677064+00:00",
+  "updated_at": "2026-12-27T13:55:55.098210+00:00",
   "events": [
+    {
+      "id": "31460214658",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T17:54:44Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "371f53c6a77de1b09b7b3797ceef465d6009de81"
+      }
+    },
     {
       "id": "24976044141",
       "type": "PullRequestEvent",
@@ -29,6 +41,43 @@
         "pull_request": {
           "number": 2
         }
+      }
+    },
+    {
+      "id": "31457384898",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T17:34:13Z",
+      "payload": {
+        "ref": "refs/heads/feat/location-temperature-map",
+        "head": "c4f4ce7187e6c4129874b0c939fe34c4c522bbbf"
+      }
+    },
+    {
+      "id": "31459679311",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T17:34:11Z",
+      "payload": {
+        "ref": "feat/location-temperature-map",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
+      "id": "31459013797",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T17:29:46Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "f1153b44cdef212ea7b5a9e206b34e0baa70dc0e"
       }
     },
     {
@@ -62,6 +111,30 @@
       }
     },
     {
+      "id": "31448879535",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T16:12:13Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "7ff534f01d554633571d1eeb0e8c096e78614348"
+      }
+    },
+    {
+      "id": "31460926992",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T15:23:32Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "bf8e84cdf0ae6fb273f3ba15875e325dfd48dfb6"
+      }
+    },
+    {
       "id": "24963963185",
       "type": "PullRequestEvent",
       "repo": {
@@ -89,6 +162,19 @@
         "pull_request": {
           "number": 1
         }
+      }
+    },
+    {
+      "id": "31435896972",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T14:57:16Z",
+      "payload": {
+        "ref": "docs/charmwave-investigacion",
+        "ref_type": "branch",
+        "description": "CharmWave: talk to your AI assistant from your Huawei Watch GT 6 Pro — voice in, text out, animated companion on your wrist"
       }
     },
     {
@@ -127,6 +213,19 @@
       }
     },
     {
+      "id": "31452405231",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T04:47:13Z",
+      "payload": {
+        "ref": "main",
+        "ref_type": "branch",
+        "description": "CharmWave: talk to your AI assistant from your Huawei Watch GT 6 Pro — voice in, text out, animated companion on your wrist"
+      }
+    },
+    {
       "id": "31360611227",
       "type": "PushEvent",
       "repo": {
@@ -151,6 +250,18 @@
       }
     },
     {
+      "id": "31468457148",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T04:05:37Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "3e8a50d1749988c7b3f79484552cd6a140d3b9cd"
+      }
+    },
+    {
       "id": "31391861921",
       "type": "PushEvent",
       "repo": {
@@ -160,6 +271,18 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "cf943951a497ccbdc45e0fbb8bc01625310c338b"
+      }
+    },
+    {
+      "id": "31445409834",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T04:00:23Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "f85f450b0dfdb639b14cca4c24e50b8e9b09b023"
       }
     },
     {
@@ -184,6 +307,18 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "49990e5349620b9bea611adf7ea2d70480557735"
+      }
+    },
+    {
+      "id": "31442498810",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T03:36:00Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "315ca0060148eec5d847e4ed053cde5974c27e7f"
       }
     },
     {
@@ -477,109 +612,6 @@
       }
     },
     {
-      "id": "24297984710",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-21T19:22:18Z",
-      "payload": {
-        "action": "created",
-        "pull_request": {
-          "number": 62
-        }
-      }
-    },
-    {
-      "id": "24297319466",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-21T19:15:57Z",
-      "payload": {
-        "action": "updated",
-        "pull_request": {
-          "number": 56
-        }
-      }
-    },
-    {
-      "id": "24262924331",
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "BrUn3y/antigravity_cli_remote"
-      },
-      "created_at": "2026-12-21T14:19:29Z",
-      "payload": {
-        "action": "created",
-        "issue": {
-          "number": 1,
-          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
-        }
-      }
-    },
-    {
-      "id": "24262004864",
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "BrUn3y/antigravity_cli_remote"
-      },
-      "created_at": "2026-12-21T14:12:01Z",
-      "payload": {
-        "action": "created",
-        "issue": {
-          "number": 1,
-          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
-        }
-      }
-    },
-    {
-      "id": "24261162569",
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "BrUn3y/antigravity_cli_remote"
-      },
-      "created_at": "2026-12-21T14:05:05Z",
-      "payload": {
-        "action": "created",
-        "issue": {
-          "number": 1,
-          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
-        }
-      }
-    },
-    {
-      "id": "24207021802",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/antigravity_cli_remote"
-      },
-      "created_at": "2026-12-21T04:41:08Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "number": 1,
-          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
-        }
-      }
-    },
-    {
-      "id": "24201918732",
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-21T03:23:38Z",
-      "payload": {
-        "action": "created",
-        "issue": {
-          "number": 60,
-          "title": "fix: read plural node counts in QAOA requests"
-        }
-      }
-    },
-    {
       "id": "30887260202",
       "type": "PushEvent",
       "repo": {
@@ -589,52 +621,6 @@
       "payload": {
         "ref": "refs/heads/master",
         "head": "090f2ed089515ad496f4d3400cafb8806d21e781"
-      }
-    },
-    {
-      "id": "30839670937",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-20T02:01:15Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "30e2f5eb3ee6a00ba928957bf5b3e7ba4cb05364"
-      }
-    },
-    {
-      "id": "24048339341",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "public-apis/public-apis"
-      },
-      "created_at": "2026-12-19T04:04:07Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "24048086261",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "MaldoAlberto/quantum-application-lifecycle"
-      },
-      "created_at": "2026-12-19T03:59:16Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
-      "id": "30704796178",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-19T02:01:07Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "dcb6d0208963fd58308bd62afabbd67b0b4d00a6"
       }
     }
   ],
