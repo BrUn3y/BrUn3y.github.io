@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T13:55:55.098210+00:00",
+  "updated_at": "2026-12-28T02:01:53.778526+00:00",
   "events": [
+    {
+      "id": "31482124629",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-27T02:01:32Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "74bd4e3b95457dbe9b399a153add7f3d216b0dc6"
+      }
+    },
     {
       "id": "31460214658",
       "type": "PushEvent",
@@ -111,6 +123,19 @@
       }
     },
     {
+      "id": "31512577692",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-26T17:26:22Z",
+      "payload": {
+        "ref": "feat/session-log-and-live-view",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
       "id": "31448879535",
       "type": "PushEvent",
       "repo": {
@@ -123,6 +148,18 @@
       }
     },
     {
+      "id": "31497901011",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T15:29:00Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "1fa0b7b899dcdd057816803a80542ef9ed176e85"
+      }
+    },
+    {
       "id": "31460926992",
       "type": "PushEvent",
       "repo": {
@@ -132,6 +169,30 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "bf8e84cdf0ae6fb273f3ba15875e325dfd48dfb6"
+      }
+    },
+    {
+      "id": "31525468481",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T15:22:36Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "29456875cd3528f6c50dd3c005bb7e02e746ac42"
+      }
+    },
+    {
+      "id": "31507055670",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-26T15:14:41Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "df702e67fff6021c4dd0fb7b1c3963b8f0ea7206"
       }
     },
     {
@@ -186,6 +247,18 @@
       "created_at": "2026-12-26T14:45:43Z",
       "payload": {
         "action": "started"
+      }
+    },
+    {
+      "id": "31486442398",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-26T07:00:56Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "063e3f0ff977d9779d46cc7ded8d0efce2e4a7ab"
       }
     },
     {
@@ -478,18 +551,6 @@
       }
     },
     {
-      "id": "30998162519",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-22T23:13:07Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "1c0a9a28db80feb67df451f5fc3cd6a84064d6ea"
-      }
-    },
-    {
       "id": "31044882910",
       "type": "PushEvent",
       "repo": {
@@ -550,30 +611,6 @@
       }
     },
     {
-      "id": "30997370878",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-22T22:12:57Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "b752e9dfae0d10f7cdf082b83349beade2c0f650"
-      }
-    },
-    {
-      "id": "31018809397",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-22T22:07:52Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "7330a8e61ca2f989c70b6ec124f883734d1ee507"
-      }
-    },
-    {
       "id": "31027584282",
       "type": "PushEvent",
       "repo": {
@@ -583,44 +620,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "14e6c845a159f3ab261bb177b2d1cfc0af36f933"
-      }
-    },
-    {
-      "id": "31011506350",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-22T21:19:24Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "24ed316d89f008e341f8edbe5ad2809d7628b8ce"
-      }
-    },
-    {
-      "id": "24298134508",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-21T19:23:46Z",
-      "payload": {
-        "action": "created",
-        "pull_request": {
-          "number": 61
-        }
-      }
-    },
-    {
-      "id": "30887260202",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-20T02:01:48Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "090f2ed089515ad496f4d3400cafb8806d21e781"
       }
     }
   ],
