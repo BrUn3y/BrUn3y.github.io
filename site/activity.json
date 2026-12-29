@@ -1,6 +1,212 @@
 {
-  "updated_at": "2026-12-29T02:01:01.492792+00:00",
+  "updated_at": "2026-12-29T15:24:40.023536+00:00",
   "events": [
+    {
+      "id": "25304949287",
+      "type": "PullRequestReviewEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-29T12:50:37Z",
+      "payload": {
+        "action": "created",
+        "pull_request": {
+          "number": 63
+        }
+      }
+    },
+    {
+      "id": "31699442071",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-29T07:01:06Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "b650a8230dcd88fa73c448523914b3dad2f5d2e6"
+      }
+    },
+    {
+      "id": "31685874675",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T05:18:00Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "4202888381e5914a44c652c621e624164802f522"
+      }
+    },
+    {
+      "id": "25261956905",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T05:17:59Z",
+      "payload": {
+        "action": "merged",
+        "number": 3,
+        "pull_request": {
+          "number": 3
+        }
+      }
+    },
+    {
+      "id": "25261707343",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T05:14:54Z",
+      "payload": {
+        "action": "opened",
+        "number": 3,
+        "pull_request": {
+          "number": 3
+        }
+      }
+    },
+    {
+      "id": "25253615993",
+      "type": "ReleaseEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:30:10Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "tag_name": "v0.12.0",
+          "name": "xTerm v0.12.0"
+        }
+      }
+    },
+    {
+      "id": "25253605598",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:30:01Z",
+      "payload": {
+        "action": "merged",
+        "number": 44,
+        "pull_request": {
+          "number": 44
+        }
+      }
+    },
+    {
+      "id": "25253034361",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:22:44Z",
+      "payload": {
+        "action": "opened",
+        "number": 44,
+        "pull_request": {
+          "number": 44
+        }
+      }
+    },
+    {
+      "id": "25252923247",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:21:19Z",
+      "payload": {
+        "action": "merged",
+        "number": 43,
+        "pull_request": {
+          "number": 43
+        }
+      }
+    },
+    {
+      "id": "31672003710",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:20:30Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "efeb18095b87f458164e1cd6ef4f6adc6638e24e"
+      }
+    },
+    {
+      "id": "25252857742",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:20:29Z",
+      "payload": {
+        "action": "merged",
+        "number": 40,
+        "pull_request": {
+          "number": 40
+        }
+      }
+    },
+    {
+      "id": "25252543842",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:16:29Z",
+      "payload": {
+        "action": "opened",
+        "number": 43,
+        "pull_request": {
+          "number": 43
+        }
+      }
+    },
+    {
+      "id": "31685619568",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-29T02:01:45Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "ddca6a588a14b76996029c821bd6e50be8120f59"
+      }
+    },
+    {
+      "id": "31698460932",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-12-29T02:01:14Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "7bbe318e9904dbee4232d04cc97bd5607b23342e"
+      }
+    },
+    {
+      "id": "31673014802",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-28T23:46:36Z",
+      "payload": {
+        "ref": "refs/heads/dependabot/npm_and_yarn/tools/report-assets/report-assets-compatible-d9c8d30cb7",
+        "head": "11eb0cd08dea657e664cbfc1ac27a5ef8acc4b65"
+      }
+    },
     {
       "id": "25235417221",
       "type": "PullRequestReviewEvent",
@@ -39,6 +245,30 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "188fa22051b9fe2d801efaee4c9aeac94924dae5"
+      }
+    },
+    {
+      "id": "31647934613",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-28T02:03:29Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "cd7130633dc0734468a87bdc1b90c554afc578a9"
+      }
+    },
+    {
+      "id": "31686534427",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-12-28T02:02:39Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "ae4fab0c1bac81a92a33392ab33af3dc26618839"
       }
     },
     {
@@ -284,36 +514,6 @@
       }
     },
     {
-      "id": "24963963185",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T15:14:40Z",
-      "payload": {
-        "action": "merged",
-        "number": 1,
-        "pull_request": {
-          "number": 1
-        }
-      }
-    },
-    {
-      "id": "24962653809",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T14:57:25Z",
-      "payload": {
-        "action": "opened",
-        "number": 1,
-        "pull_request": {
-          "number": 1
-        }
-      }
-    },
-    {
       "id": "31541808252",
       "type": "PushEvent",
       "repo": {
@@ -339,17 +539,6 @@
       }
     },
     {
-      "id": "24961791875",
-      "type": "WatchEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T14:45:43Z",
-      "payload": {
-        "action": "started"
-      }
-    },
-    {
       "id": "31486442398",
       "type": "PushEvent",
       "repo": {
@@ -359,30 +548,6 @@
       "payload": {
         "ref": "refs/heads/master",
         "head": "063e3f0ff977d9779d46cc7ded8d0efce2e4a7ab"
-      }
-    },
-    {
-      "id": "31337562998",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T04:54:59Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "50c414689fbe1bc66aecfc38e7534955c259cf4f"
-      }
-    },
-    {
-      "id": "31336845668",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T04:47:31Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "7b01c474177e7e168eed04dfa6b7321a0ba05dfe"
       }
     },
     {
@@ -396,18 +561,6 @@
         "ref": "main",
         "ref_type": "branch",
         "description": "CharmWave: talk to your AI assistant from your Huawei Watch GT 6 Pro — voice in, text out, animated companion on your wrist"
-      }
-    },
-    {
-      "id": "31360611227",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T04:29:22Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "9a7b0497f4b27e941379449fb21fdf889ff1700c"
       }
     },
     {
@@ -459,30 +612,6 @@
       }
     },
     {
-      "id": "31360904269",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T03:49:41Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "2b67eecc994b62160f1c044322499c7f3b19ba30"
-      }
-    },
-    {
-      "id": "31360881951",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T03:49:30Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "49990e5349620b9bea611adf7ea2d70480557735"
-      }
-    },
-    {
       "id": "31442498810",
       "type": "PushEvent",
       "repo": {
@@ -507,18 +636,6 @@
       }
     },
     {
-      "id": "31379065799",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-26T02:01:03Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "a29d3a73422ea1e0e045a4e7b97b484d34c1f1e7"
-      }
-    },
-    {
       "id": "31396156073",
       "type": "PushEvent",
       "repo": {
@@ -529,105 +646,73 @@
         "ref": "refs/heads/main",
         "head": "76c925e9b2f3a26c98f2ca9ab55b16570a81ebfb"
       }
-    },
-    {
-      "id": "31342839198",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-25T16:42:18Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "23bafcbcede91b1ff52603ec6f7a3769182795af"
-      }
-    },
-    {
-      "id": "31356844315",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-24T22:59:49Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "ced7fa0c0388b5d78a6552ea868f7847ec1091fb"
-      }
-    },
-    {
-      "id": "31254336659",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-24T22:52:18Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "7ced3d6c6e62c28d007f8fc2ba54f8e94e31aa1f"
-      }
-    },
-    {
-      "id": "31210766082",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-24T22:45:38Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "9a0f235070f904979171205d6e2d525bf6185634"
-      }
-    },
-    {
-      "id": "31256825507",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-24T02:02:29Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "5d07b6f84c2317008f0398a3b0faa97e009f7968"
-      }
-    },
-    {
-      "id": "31244789598",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-24T02:01:18Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "e3fa2d0787d76a0da6d15de0f41d2793f117bbf3"
-      }
-    },
-    {
-      "id": "31084308930",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-23T02:02:36Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "30d43114e3fb4670ee2a42d5926e961e2029aa98"
-      }
-    },
-    {
-      "id": "31087462355",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-22T22:33:16Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "1ef2e806fbcc4fe5c10c0b8cc2ed90c6af8eaf9c"
-      }
     }
   ],
   "issue_events": [
+    {
+      "id": "issue-7350738106",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T05:17:59Z",
+      "payload": {
+        "action": "Updated",
+        "number": 3,
+        "pull_request": {
+          "number": 3,
+          "title": "fix: location heartbeat so the map stays up while standing still"
+        }
+      }
+    },
+    {
+      "id": "issue-7349063685",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:30:01Z",
+      "payload": {
+        "action": "Updated",
+        "number": 44,
+        "pull_request": {
+          "number": 44,
+          "title": "Prepare xTerm v0.12.0 release"
+        }
+      }
+    },
+    {
+      "id": "issue-7348972881",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:21:19Z",
+      "payload": {
+        "action": "Updated",
+        "number": 43,
+        "pull_request": {
+          "number": 43,
+          "title": "Add Hermes support, detect Codex display models, and label sessions by folder"
+        }
+      }
+    },
+    {
+      "id": "issue-7016133954",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:20:29Z",
+      "payload": {
+        "action": "Updated",
+        "number": 40,
+        "pull_request": {
+          "number": 40,
+          "title": "Count open agent sessions in Discord Rich Presence"
+        }
+      }
+    },
     {
       "id": "issue-7295126940",
       "type": "PullRequestEvent",
@@ -753,70 +838,6 @@
         "pull_request": {
           "number": 47,
           "title": "Document safe IBM Quantum submission and job recovery"
-        }
-      }
-    },
-    {
-      "id": "issue-6860430235",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-16T16:13:41Z",
-      "payload": {
-        "action": "Updated",
-        "number": 45,
-        "pull_request": {
-          "number": 45,
-          "title": "Document and verify built-in quantum experiments"
-        }
-      }
-    },
-    {
-      "id": "issue-6609128699",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-16T16:08:56Z",
-      "payload": {
-        "action": "Updated",
-        "number": 41,
-        "pull_request": {
-          "number": 41,
-          "title": "Extend the contributor guide and publish a project roadmap"
-        }
-      }
-    },
-    {
-      "id": "issue-5736588250",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "microsoft/qdk"
-      },
-      "created_at": "2026-12-15T23:52:47Z",
-      "payload": {
-        "action": "Updated",
-        "number": 3899,
-        "pull_request": {
-          "number": 3899,
-          "title": "Add notebook dependency completion coverage"
-        }
-      }
-    },
-    {
-      "id": "issue-7016407419",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-15T02:27:28Z",
-      "payload": {
-        "action": "Updated",
-        "number": 41,
-        "pull_request": {
-          "number": 41,
-          "title": "Add the B42 Field Notes visual theme"
         }
       }
     }
