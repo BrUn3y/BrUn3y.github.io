@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-30T02:01:19.272902+00:00",
+  "updated_at": "2026-12-30T14:40:49.220465+00:00",
   "events": [
+    {
+      "id": "31814523565",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/BrUn3y.github.io"
+      },
+      "created_at": "2026-12-30T02:01:55Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "656ea300b10b3f8de2b2a052913f4bd69b398238"
+      }
+    },
     {
       "id": "25382168180",
       "type": "PullRequestEvent",
@@ -62,6 +74,31 @@
       }
     },
     {
+      "id": "31784371572",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:10:06Z",
+      "payload": {
+        "ref": "refs/heads/fix/instagram-camera-fallback",
+        "head": "9de8619a444ced3ad396d3496709573bff133fdd"
+      }
+    },
+    {
+      "id": "31799078384",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:10:04Z",
+      "payload": {
+        "ref": "fix/instagram-camera-fallback",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
       "id": "25375320714",
       "type": "PullRequestEvent",
       "repo": {
@@ -77,6 +114,18 @@
       }
     },
     {
+      "id": "31787783816",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:37:42Z",
+      "payload": {
+        "ref": "refs/heads/fix/ig-live-camera-state",
+        "head": "fb9e3ade7f31dd9c9c8cd47488ff3d838dbf9c8c"
+      }
+    },
+    {
       "id": "25374693660",
       "type": "PullRequestEvent",
       "repo": {
@@ -89,6 +138,31 @@
         "pull_request": {
           "number": 10
         }
+      }
+    },
+    {
+      "id": "31793774882",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:32:26Z",
+      "payload": {
+        "ref": "fix/ig-live-camera-state",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
+      "id": "31790847099",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:12:31Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "1f27a2c03ab4c412f17ce4468fc7413d3e704507"
       }
     },
     {
@@ -119,6 +193,30 @@
         "pull_request": {
           "number": 9
         }
+      }
+    },
+    {
+      "id": "31784274990",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:08:29Z",
+      "payload": {
+        "ref": "refs/heads/feat/instagram-live",
+        "head": "b881b3617b96872fc2c3db7b552eb698f64db949"
+      }
+    },
+    {
+      "id": "31775325686",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:01:33Z",
+      "payload": {
+        "ref": "refs/heads/feat/instagram-live",
+        "head": "c2c79168be8ce5159948b9d6a2753c10f2517cce"
       }
     },
     {
@@ -160,6 +258,18 @@
         "pull_request": {
           "number": 8
         }
+      }
+    },
+    {
+      "id": "31797385874",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:22:07Z",
+      "payload": {
+        "ref": "refs/heads/feat/instagram-live",
+        "head": "3db4ab044242c1dc647f2d61073bdda48eeb0b53"
       }
     },
     {
@@ -280,6 +390,19 @@
         "pull_request": {
           "number": 4
         }
+      }
+    },
+    {
+      "id": "31772186814",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:30:59Z",
+      "payload": {
+        "ref": "feat/live-video-web",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
       }
     },
     {
@@ -528,20 +651,6 @@
       }
     },
     {
-      "id": "25235417026",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-28T23:45:28Z",
-      "payload": {
-        "action": "dismissed",
-        "pull_request": {
-          "number": 62
-        }
-      }
-    },
-    {
       "id": "31633182447",
       "type": "PushEvent",
       "repo": {
@@ -575,115 +684,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "ae4fab0c1bac81a92a33392ab33af3dc26618839"
-      }
-    },
-    {
-      "id": "31571703875",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-27T02:01:13Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "3fbee61feeb8b431deb393b94f800746104dccdf"
-      }
-    },
-    {
-      "id": "31545055592",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-27T01:23:40Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "762e901686c87098399ea8c276fda842511f95b5"
-      }
-    },
-    {
-      "id": "31512577692",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:26:22Z",
-      "payload": {
-        "ref": "feat/session-log-and-live-view",
-        "ref_type": "branch",
-        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
-      }
-    },
-    {
-      "id": "31533125167",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T16:21:51Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "6bc4007d51732e8bc484bcea80220bf6854ed43d"
-      }
-    },
-    {
-      "id": "31533017512",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T16:20:55Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "0e1339de62ffb0944cedee064efe974e33cb91ec"
-      }
-    },
-    {
-      "id": "31497901011",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T15:29:00Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "1fa0b7b899dcdd057816803a80542ef9ed176e85"
-      }
-    },
-    {
-      "id": "31525468481",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T15:22:36Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "29456875cd3528f6c50dd3c005bb7e02e746ac42"
-      }
-    },
-    {
-      "id": "31507055670",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T15:14:41Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "df702e67fff6021c4dd0fb7b1c3963b8f0ea7206"
-      }
-    },
-    {
-      "id": "31541808252",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T14:57:18Z",
-      "payload": {
-        "ref": "refs/heads/docs/charmwave-investigacion",
-        "head": "f470b3558772a557c2715f5f3c924964f3f4750c"
       }
     }
   ],
