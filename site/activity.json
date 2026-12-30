@@ -1,6 +1,287 @@
 {
-  "updated_at": "2026-12-29T15:24:40.023536+00:00",
+  "updated_at": "2026-12-30T02:01:19.272902+00:00",
   "events": [
+    {
+      "id": "25382168180",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:58:02Z",
+      "payload": {
+        "action": "merged",
+        "number": 12,
+        "pull_request": {
+          "number": 12
+        }
+      }
+    },
+    {
+      "id": "25381968891",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:55:41Z",
+      "payload": {
+        "action": "opened",
+        "number": 12,
+        "pull_request": {
+          "number": 12
+        }
+      }
+    },
+    {
+      "id": "25378574860",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:16:27Z",
+      "payload": {
+        "action": "merged",
+        "number": 11,
+        "pull_request": {
+          "number": 11
+        }
+      }
+    },
+    {
+      "id": "25378317862",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:13:38Z",
+      "payload": {
+        "action": "opened",
+        "number": 11,
+        "pull_request": {
+          "number": 11
+        }
+      }
+    },
+    {
+      "id": "25375320714",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:39:46Z",
+      "payload": {
+        "action": "merged",
+        "number": 10,
+        "pull_request": {
+          "number": 10
+        }
+      }
+    },
+    {
+      "id": "25374693660",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:32:35Z",
+      "payload": {
+        "action": "opened",
+        "number": 10,
+        "pull_request": {
+          "number": 10
+        }
+      }
+    },
+    {
+      "id": "25372895793",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:12:30Z",
+      "payload": {
+        "action": "merged",
+        "number": 9,
+        "pull_request": {
+          "number": 9
+        }
+      }
+    },
+    {
+      "id": "25372878811",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:12:20Z",
+      "payload": {
+        "action": "opened",
+        "number": 9,
+        "pull_request": {
+          "number": 9
+        }
+      }
+    },
+    {
+      "id": "25371734753",
+      "type": "WatchEvent",
+      "repo": {
+        "name": "pedroSG94/RootEncoder"
+      },
+      "created_at": "2026-12-29T22:59:40Z",
+      "payload": {
+        "action": "started"
+      }
+    },
+    {
+      "id": "25371328451",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:55:07Z",
+      "payload": {
+        "action": "merged",
+        "number": 8,
+        "pull_request": {
+          "number": 8
+        }
+      }
+    },
+    {
+      "id": "25368353500",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:23:10Z",
+      "payload": {
+        "action": "opened",
+        "number": 8,
+        "pull_request": {
+          "number": 8
+        }
+      }
+    },
+    {
+      "id": "25357537760",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T20:35:45Z",
+      "payload": {
+        "action": "merged",
+        "number": 7,
+        "pull_request": {
+          "number": 7
+        }
+      }
+    },
+    {
+      "id": "25357485781",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T20:35:17Z",
+      "payload": {
+        "action": "opened",
+        "number": 7,
+        "pull_request": {
+          "number": 7
+        }
+      }
+    },
+    {
+      "id": "25351385881",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:38:14Z",
+      "payload": {
+        "action": "merged",
+        "number": 6,
+        "pull_request": {
+          "number": 6
+        }
+      }
+    },
+    {
+      "id": "25351369365",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:38:05Z",
+      "payload": {
+        "action": "opened",
+        "number": 6,
+        "pull_request": {
+          "number": 6
+        }
+      }
+    },
+    {
+      "id": "25351335913",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:37:45Z",
+      "payload": {
+        "action": "merged",
+        "number": 5,
+        "pull_request": {
+          "number": 5
+        }
+      }
+    },
+    {
+      "id": "25350876952",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:33:26Z",
+      "payload": {
+        "action": "opened",
+        "number": 5,
+        "pull_request": {
+          "number": 5
+        }
+      }
+    },
+    {
+      "id": "25350835283",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:33:02Z",
+      "payload": {
+        "action": "merged",
+        "number": 4,
+        "pull_request": {
+          "number": 4
+        }
+      }
+    },
+    {
+      "id": "25350626739",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:31:07Z",
+      "payload": {
+        "action": "opened",
+        "number": 4,
+        "pull_request": {
+          "number": 4
+        }
+      }
+    },
     {
       "id": "25304949287",
       "type": "PullRequestReviewEvent",
@@ -115,6 +396,19 @@
       }
     },
     {
+      "id": "31702620556",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:22:23Z",
+      "payload": {
+        "ref": "release/v0.12.0",
+        "ref_type": "branch",
+        "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
+      }
+    },
+    {
       "id": "25252923247",
       "type": "PullRequestEvent",
       "repo": {
@@ -127,6 +421,18 @@
         "pull_request": {
           "number": 43
         }
+      }
+    },
+    {
+      "id": "31702404378",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/xTerm"
+      },
+      "created_at": "2026-12-29T03:20:51Z",
+      "payload": {
+        "ref": "refs/heads/feat/hermes-model-session-folders",
+        "head": "ecae75d62f5f7b64751b3096ce07d3cb67175c01"
       }
     },
     {
@@ -272,18 +578,6 @@
       }
     },
     {
-      "id": "31482124629",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-27T02:01:32Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "74bd4e3b95457dbe9b399a153add7f3d216b0dc6"
-      }
-    },
-    {
       "id": "31571703875",
       "type": "PushEvent",
       "repo": {
@@ -305,115 +599,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "762e901686c87098399ea8c276fda842511f95b5"
-      }
-    },
-    {
-      "id": "31460214658",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:54:44Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "371f53c6a77de1b09b7b3797ceef465d6009de81"
-      }
-    },
-    {
-      "id": "24976044141",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:54:43Z",
-      "payload": {
-        "action": "merged",
-        "number": 2,
-        "pull_request": {
-          "number": 2
-        }
-      }
-    },
-    {
-      "id": "24976025066",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:54:29Z",
-      "payload": {
-        "action": "opened",
-        "number": 2,
-        "pull_request": {
-          "number": 2
-        }
-      }
-    },
-    {
-      "id": "31457384898",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:34:13Z",
-      "payload": {
-        "ref": "refs/heads/feat/location-temperature-map",
-        "head": "c4f4ce7187e6c4129874b0c939fe34c4c522bbbf"
-      }
-    },
-    {
-      "id": "31459679311",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:34:11Z",
-      "payload": {
-        "ref": "feat/location-temperature-map",
-        "ref_type": "branch",
-        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
-      }
-    },
-    {
-      "id": "31459013797",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:29:46Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "f1153b44cdef212ea7b5a9e206b34e0baa70dc0e"
-      }
-    },
-    {
-      "id": "24974153732",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:29:45Z",
-      "payload": {
-        "action": "merged",
-        "number": 1,
-        "pull_request": {
-          "number": 1
-        }
-      }
-    },
-    {
-      "id": "24973908926",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:26:34Z",
-      "payload": {
-        "action": "opened",
-        "number": 1,
-        "pull_request": {
-          "number": 1
-        }
       }
     },
     {
@@ -454,18 +639,6 @@
       }
     },
     {
-      "id": "31448879535",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T16:12:13Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "7ff534f01d554633571d1eeb0e8c096e78614348"
-      }
-    },
-    {
       "id": "31497901011",
       "type": "PushEvent",
       "repo": {
@@ -475,18 +648,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "1fa0b7b899dcdd057816803a80542ef9ed176e85"
-      }
-    },
-    {
-      "id": "31460926992",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T15:23:32Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "bf8e84cdf0ae6fb273f3ba15875e325dfd48dfb6"
       }
     },
     {
@@ -524,131 +685,153 @@
         "ref": "refs/heads/docs/charmwave-investigacion",
         "head": "f470b3558772a557c2715f5f3c924964f3f4750c"
       }
-    },
-    {
-      "id": "31435896972",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T14:57:16Z",
-      "payload": {
-        "ref": "docs/charmwave-investigacion",
-        "ref_type": "branch",
-        "description": "CharmWave: talk to your AI assistant from your Huawei Watch GT 6 Pro — voice in, text out, animated companion on your wrist"
-      }
-    },
-    {
-      "id": "31486442398",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-26T07:00:56Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "063e3f0ff977d9779d46cc7ded8d0efce2e4a7ab"
-      }
-    },
-    {
-      "id": "31452405231",
-      "type": "CreateEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T04:47:13Z",
-      "payload": {
-        "ref": "main",
-        "ref_type": "branch",
-        "description": "CharmWave: talk to your AI assistant from your Huawei Watch GT 6 Pro — voice in, text out, animated companion on your wrist"
-      }
-    },
-    {
-      "id": "31421100726",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T04:08:25Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "f4c1b210fec73644ff6f075a0cdba828762d0d57"
-      }
-    },
-    {
-      "id": "31468457148",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T04:05:37Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "3e8a50d1749988c7b3f79484552cd6a140d3b9cd"
-      }
-    },
-    {
-      "id": "31391861921",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T04:03:46Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "cf943951a497ccbdc45e0fbb8bc01625310c338b"
-      }
-    },
-    {
-      "id": "31445409834",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T04:00:23Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "f85f450b0dfdb639b14cca4c24e50b8e9b09b023"
-      }
-    },
-    {
-      "id": "31442498810",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T03:36:00Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "315ca0060148eec5d847e4ed053cde5974c27e7f"
-      }
-    },
-    {
-      "id": "31379114287",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-26T02:01:26Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "3d44ac6de2e93fc3eb10f7f5297865cea88dc384"
-      }
-    },
-    {
-      "id": "31396156073",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-25T17:12:35Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "76c925e9b2f3a26c98f2ca9ab55b16570a81ebfb"
-      }
     }
   ],
   "issue_events": [
+    {
+      "id": "issue-7373550074",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:58:02Z",
+      "payload": {
+        "action": "Updated",
+        "number": 12,
+        "pull_request": {
+          "number": 12,
+          "title": "fix: Instagram Live sin cámara no conectaba (forceRender + timeout + etapas)"
+        }
+      }
+    },
+    {
+      "id": "issue-7372844190",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:16:28Z",
+      "payload": {
+        "action": "Updated",
+        "number": 11,
+        "pull_request": {
+          "number": 11,
+          "title": "fix: Instagram Live camera resolution fallback + optional camera toggle (v1.3.2)"
+        }
+      }
+    },
+    {
+      "id": "issue-7372142398",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:39:46Z",
+      "payload": {
+        "action": "Updated",
+        "number": 10,
+        "pull_request": {
+          "number": 10,
+          "title": "fix: Instagram Live camera state stuck after WebRTC (v1.3.1)"
+        }
+      }
+    },
+    {
+      "id": "issue-7371784023",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:12:30Z",
+      "payload": {
+        "action": "Updated",
+        "number": 9,
+        "pull_request": {
+          "number": 9,
+          "title": "fix(android): build fixes for Instagram Live v1.3 (Kotlin 2.2.21, object import)"
+        }
+      }
+    },
+    {
+      "id": "issue-7370928466",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:55:07Z",
+      "payload": {
+        "action": "Updated",
+        "number": 8,
+        "pull_request": {
+          "number": 8,
+          "title": "feat(android): Instagram Live RTMPS mode (v1.3)"
+        }
+      }
+    },
+    {
+      "id": "issue-7368842943",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T20:35:45Z",
+      "payload": {
+        "action": "Updated",
+        "number": 7,
+        "pull_request": {
+          "number": 7,
+          "title": "fix: video ANR after ~1 min on rear camera (v1.2.1)"
+        }
+      }
+    },
+    {
+      "id": "issue-7367685691",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:38:14Z",
+      "payload": {
+        "action": "Updated",
+        "number": 6,
+        "pull_request": {
+          "number": 6,
+          "title": "Fix: reapply live video on redesigned dashboard/live, update README and site"
+        }
+      }
+    },
+    {
+      "id": "issue-7367594298",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:37:45Z",
+      "payload": {
+        "action": "Updated",
+        "number": 5,
+        "pull_request": {
+          "number": 5,
+          "title": "App v1.2: WebRTC live video toggle, 9:16 Live framing preview, simpler UI sections"
+        }
+      }
+    },
+    {
+      "id": "issue-7367546285",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:33:03Z",
+      "payload": {
+        "action": "Updated",
+        "number": 4,
+        "pull_request": {
+          "number": 4,
+          "title": "Live video (WebRTC): signaling relay + video panel in dashboard and /live"
+        }
+      }
+    },
     {
       "id": "issue-7350738106",
       "type": "PullRequestEvent",
@@ -694,150 +877,6 @@
         "pull_request": {
           "number": 43,
           "title": "Add Hermes support, detect Codex display models, and label sessions by folder"
-        }
-      }
-    },
-    {
-      "id": "issue-7016133954",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:20:29Z",
-      "payload": {
-        "action": "Updated",
-        "number": 40,
-        "pull_request": {
-          "number": 40,
-          "title": "Count open agent sessions in Discord Rich Presence"
-        }
-      }
-    },
-    {
-      "id": "issue-7295126940",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:54:43Z",
-      "payload": {
-        "action": "Updated",
-        "number": 2,
-        "pull_request": {
-          "number": 2,
-          "title": "Optional location + temperature sharing with map in dashboard and live view"
-        }
-      }
-    },
-    {
-      "id": "issue-7294694552",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-26T17:29:45Z",
-      "payload": {
-        "action": "Updated",
-        "number": 1,
-        "pull_request": {
-          "number": 1,
-          "title": "Session log in dashboard + vertical 9:16 live view (/live)"
-        }
-      }
-    },
-    {
-      "id": "issue-7292379399",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/charmwave"
-      },
-      "created_at": "2026-12-26T15:14:40Z",
-      "payload": {
-        "action": "Updated",
-        "number": 1,
-        "pull_request": {
-          "number": 1,
-          "title": "docs: CharmWave technical research, milestones and validation labels"
-        }
-      }
-    },
-    {
-      "id": "issue-7148249377",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/antigravity_cli_remote"
-      },
-      "created_at": "2026-12-21T14:19:29Z",
-      "payload": {
-        "action": "Updated",
-        "number": 1,
-        "issue": {
-          "number": 1,
-          "title": "Migrar de Gemini CLI a Antigravity CLI (agy)"
-        }
-      }
-    },
-    {
-      "id": "issue-7057182796",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-16T16:58:15Z",
-      "payload": {
-        "action": "Updated",
-        "number": 59,
-        "pull_request": {
-          "number": 59,
-          "title": "Refresh Qiskit Lab to match the public DAM landing page"
-        }
-      }
-    },
-    {
-      "id": "issue-6860979484",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-16T16:18:33Z",
-      "payload": {
-        "action": "Updated",
-        "number": 48,
-        "pull_request": {
-          "number": 48,
-          "title": "Add the tailored review checks for this repository"
-        }
-      }
-    },
-    {
-      "id": "issue-6551347678",
-      "type": "IssuesEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-16T16:15:16Z",
-      "payload": {
-        "action": "Updated",
-        "number": 30,
-        "issue": {
-          "number": 30,
-          "title": "[P2] Improve Hardware Execution, Credentials, and Job Recovery Guidance"
-        }
-      }
-    },
-    {
-      "id": "issue-6860959615",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-16T16:15:15Z",
-      "payload": {
-        "action": "Updated",
-        "number": 47,
-        "pull_request": {
-          "number": 47,
-          "title": "Document safe IBM Quantum submission and job recovery"
         }
       }
     }
