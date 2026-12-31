@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-30T14:40:49.220465+00:00",
+  "updated_at": "2026-12-31T02:01:44.989593+00:00",
   "events": [
+    {
+      "id": "25511202976",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-30T23:30:22Z",
+      "payload": {
+        "action": "opened",
+        "number": 2,
+        "pull_request": {
+          "number": 2
+        }
+      }
+    },
     {
       "id": "31814523565",
       "type": "PushEvent",
@@ -41,6 +56,18 @@
         "pull_request": {
           "number": 12
         }
+      }
+    },
+    {
+      "id": "31859449658",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:16:28Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "4d7f8bb958a35415284ee95a78d83f5d184ca22f"
       }
     },
     {
@@ -273,6 +300,30 @@
       }
     },
     {
+      "id": "31842250056",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:17:45Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "49c7388d7a3c4497afda0143d854a489cc42cd90"
+      }
+    },
+    {
+      "id": "31858912772",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T20:35:46Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "cbd8252f745e2f59c9462cb34888d367b3acca63"
+      }
+    },
+    {
       "id": "25357537760",
       "type": "PullRequestEvent",
       "repo": {
@@ -300,6 +351,43 @@
         "pull_request": {
           "number": 7
         }
+      }
+    },
+    {
+      "id": "31865552539",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T20:35:08Z",
+      "payload": {
+        "ref": "refs/heads/fix/video-anr-v1.2.1",
+        "head": "208fd70773a30ed446d5acacbf42b95bdd9c2ebe"
+      }
+    },
+    {
+      "id": "31861880693",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T20:35:06Z",
+      "payload": {
+        "ref": "fix/video-anr-v1.2.1",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
+      "id": "31850276217",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:38:15Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "eaa5f06b90c819d5acd8fa7e4b650ed2fcd14cbb"
       }
     },
     {
@@ -333,6 +421,31 @@
       }
     },
     {
+      "id": "31818667502",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:37:58Z",
+      "payload": {
+        "ref": "refs/heads/fix/live-video-on-redesign",
+        "head": "2091d466387ae23e3f32840ddfb9b0b0614dd178"
+      }
+    },
+    {
+      "id": "31855089202",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:37:56Z",
+      "payload": {
+        "ref": "fix/live-video-on-redesign",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
       "id": "25351335913",
       "type": "PullRequestEvent",
       "repo": {
@@ -363,6 +476,18 @@
       }
     },
     {
+      "id": "31849515362",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:33:13Z",
+      "payload": {
+        "ref": "refs/heads/feat/live-video-app",
+        "head": "72397067c7be76e66ec0b82f9538352077d023a4"
+      }
+    },
+    {
       "id": "25350835283",
       "type": "PullRequestEvent",
       "repo": {
@@ -390,6 +515,18 @@
         "pull_request": {
           "number": 4
         }
+      }
+    },
+    {
+      "id": "31851336245",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T19:31:01Z",
+      "payload": {
+        "ref": "refs/heads/feat/live-video-web",
+        "head": "4e2e47f12f8c50d755de2426375bc7945f78b843"
       }
     },
     {
@@ -444,81 +581,6 @@
       }
     },
     {
-      "id": "25261956905",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-29T05:17:59Z",
-      "payload": {
-        "action": "merged",
-        "number": 3,
-        "pull_request": {
-          "number": 3
-        }
-      }
-    },
-    {
-      "id": "25261707343",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-29T05:14:54Z",
-      "payload": {
-        "action": "opened",
-        "number": 3,
-        "pull_request": {
-          "number": 3
-        }
-      }
-    },
-    {
-      "id": "25253615993",
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:30:10Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "tag_name": "v0.12.0",
-          "name": "xTerm v0.12.0"
-        }
-      }
-    },
-    {
-      "id": "25253605598",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:30:01Z",
-      "payload": {
-        "action": "merged",
-        "number": 44,
-        "pull_request": {
-          "number": 44
-        }
-      }
-    },
-    {
-      "id": "25253034361",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:22:44Z",
-      "payload": {
-        "action": "opened",
-        "number": 44,
-        "pull_request": {
-          "number": 44
-        }
-      }
-    },
-    {
       "id": "31702620556",
       "type": "CreateEvent",
       "repo": {
@@ -529,21 +591,6 @@
         "ref": "release/v0.12.0",
         "ref_type": "branch",
         "description": "A desktop terminal built with Electron, React, and TypeScript, featuring split panes, a file explorer, and live coding agent activity."
-      }
-    },
-    {
-      "id": "25252923247",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:21:19Z",
-      "payload": {
-        "action": "merged",
-        "number": 43,
-        "pull_request": {
-          "number": 43
-        }
       }
     },
     {
@@ -568,36 +615,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "efeb18095b87f458164e1cd6ef4f6adc6638e24e"
-      }
-    },
-    {
-      "id": "25252857742",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:20:29Z",
-      "payload": {
-        "action": "merged",
-        "number": 40,
-        "pull_request": {
-          "number": 40
-        }
-      }
-    },
-    {
-      "id": "25252543842",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:16:29Z",
-      "payload": {
-        "action": "opened",
-        "number": 43,
-        "pull_request": {
-          "number": 43
-        }
       }
     },
     {
@@ -637,44 +654,6 @@
       }
     },
     {
-      "id": "25235417221",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-28T23:45:28Z",
-      "payload": {
-        "action": "updated",
-        "pull_request": {
-          "number": 62
-        }
-      }
-    },
-    {
-      "id": "31633182447",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-28T22:18:25Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "188fa22051b9fe2d801efaee4c9aeac94924dae5"
-      }
-    },
-    {
-      "id": "31647934613",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-28T02:03:29Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "cd7130633dc0734468a87bdc1b90c554afc578a9"
-      }
-    },
-    {
       "id": "31686534427",
       "type": "PushEvent",
       "repo": {
@@ -688,6 +667,22 @@
     }
   ],
   "issue_events": [
+    {
+      "id": "issue-7398100318",
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-30T23:30:22Z",
+      "payload": {
+        "action": "Updated",
+        "number": 2,
+        "pull_request": {
+          "number": 2,
+          "title": "docs: plan del hito 1 y sonda de micrófono"
+        }
+      }
+    },
     {
       "id": "issue-7373550074",
       "type": "PullRequestEvent",
@@ -861,22 +856,6 @@
         "pull_request": {
           "number": 44,
           "title": "Prepare xTerm v0.12.0 release"
-        }
-      }
-    },
-    {
-      "id": "issue-7348972881",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:21:19Z",
-      "payload": {
-        "action": "Updated",
-        "number": 43,
-        "pull_request": {
-          "number": 43,
-          "title": "Add Hermes support, detect Codex display models, and label sessions by folder"
         }
       }
     }

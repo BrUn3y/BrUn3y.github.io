@@ -385,6 +385,7 @@ main { min-width: 0; }
 .qiskit-circuit { position: absolute; inset: 27px 0 20px; width: 100%; height: calc(100% - 47px); object-fit: contain; }
 .xterm-art { background-color: #efbfa5; color: #633928; }
 .heart-art { background-color: #10131f; color: #f5ecff; }
+.dotdial-art { background-color: #e8e6df; color: #23252b; }
 .xterm-window {
   position: absolute;
   inset: 0;
