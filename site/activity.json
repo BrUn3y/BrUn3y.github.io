@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:01:44.989593+00:00",
+  "updated_at": "2026-12-31T14:52:44.477993+00:00",
   "events": [
     {
       "id": "25511202976",
@@ -17,6 +17,31 @@
       }
     },
     {
+      "id": "31902191176",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/nothing-watch-faces"
+      },
+      "created_at": "2026-12-30T17:37:58Z",
+      "payload": {
+        "ref": "main",
+        "ref_type": "branch",
+        "description": "Five dot-matrix watch faces for Huawei Watch GT 6 Pro"
+      }
+    },
+    {
+      "id": "31904411849",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-30T02:02:26Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "0801664da672e82d70ef880740c76e6f45b65cc9"
+      }
+    },
+    {
       "id": "31814523565",
       "type": "PushEvent",
       "repo": {
@@ -26,6 +51,18 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "656ea300b10b3f8de2b2a052913f4bd69b398238"
+      }
+    },
+    {
+      "id": "31896355339",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-30T00:58:03Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "461ade3a32e2825491388a9480c4e7ea802c1c40"
       }
     },
     {
@@ -153,6 +190,18 @@
       }
     },
     {
+      "id": "31893378998",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T23:35:22Z",
+      "payload": {
+        "ref": "refs/heads/fix/ig-live-camera-state",
+        "head": "eb9182e3a43039630a634b7f43ca1e500d5a5c24"
+      }
+    },
+    {
       "id": "25374693660",
       "type": "PullRequestEvent",
       "repo": {
@@ -258,6 +307,18 @@
       }
     },
     {
+      "id": "31884214781",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:55:08Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "cd044e40270ca1a1ed4375a6e28aac234589e913"
+      }
+    },
+    {
       "id": "25371328451",
       "type": "PullRequestEvent",
       "repo": {
@@ -270,6 +331,18 @@
         "pull_request": {
           "number": 8
         }
+      }
+    },
+    {
+      "id": "31883517988",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:51:50Z",
+      "payload": {
+        "ref": "refs/heads/feat/instagram-live",
+        "head": "d2cc8be62944591a3ed4135da3f574b453de843d"
       }
     },
     {
@@ -300,6 +373,19 @@
       }
     },
     {
+      "id": "31879157925",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:22:05Z",
+      "payload": {
+        "ref": "feat/instagram-live",
+        "ref_type": "branch",
+        "description": "Investigación: datos en tiempo real del Huawei Watch GT 6 Pro en un dashboard web (broadcast BLE de FC, Health Kit, arquitectura y plan por fases)"
+      }
+    },
+    {
       "id": "31842250056",
       "type": "PushEvent",
       "repo": {
@@ -309,6 +395,18 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "49c7388d7a3c4497afda0143d854a489cc42cd90"
+      }
+    },
+    {
+      "id": "31877193795",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/huawei-watch-realtime"
+      },
+      "created_at": "2026-12-29T22:10:08Z",
+      "payload": {
+        "ref": "refs/heads/main",
+        "head": "bda58160c9b41118b077d6f731cf2de7fd0f7e6b"
       }
     },
     {
@@ -543,44 +641,6 @@
       }
     },
     {
-      "id": "25304949287",
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-29T12:50:37Z",
-      "payload": {
-        "action": "created",
-        "pull_request": {
-          "number": 63
-        }
-      }
-    },
-    {
-      "id": "31699442071",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-29T07:01:06Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "b650a8230dcd88fa73c448523914b3dad2f5d2e6"
-      }
-    },
-    {
-      "id": "31685874675",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-29T05:18:00Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "4202888381e5914a44c652c621e624164802f522"
-      }
-    },
-    {
       "id": "31702620556",
       "type": "CreateEvent",
       "repo": {
@@ -603,66 +663,6 @@
       "payload": {
         "ref": "refs/heads/feat/hermes-model-session-folders",
         "head": "ecae75d62f5f7b64751b3096ce07d3cb67175c01"
-      }
-    },
-    {
-      "id": "31672003710",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/xTerm"
-      },
-      "created_at": "2026-12-29T03:20:30Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "efeb18095b87f458164e1cd6ef4f6adc6638e24e"
-      }
-    },
-    {
-      "id": "31685619568",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/Brun3y"
-      },
-      "created_at": "2026-12-29T02:01:45Z",
-      "payload": {
-        "ref": "refs/heads/master",
-        "head": "ddca6a588a14b76996029c821bd6e50be8120f59"
-      }
-    },
-    {
-      "id": "31698460932",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-29T02:01:14Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "7bbe318e9904dbee4232d04cc97bd5607b23342e"
-      }
-    },
-    {
-      "id": "31673014802",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/qiskit_lab"
-      },
-      "created_at": "2026-12-28T23:46:36Z",
-      "payload": {
-        "ref": "refs/heads/dependabot/npm_and_yarn/tools/report-assets/report-assets-compatible-d9c8d30cb7",
-        "head": "11eb0cd08dea657e664cbfc1ac27a5ef8acc4b65"
-      }
-    },
-    {
-      "id": "31686534427",
-      "type": "PushEvent",
-      "repo": {
-        "name": "BrUn3y/BrUn3y.github.io"
-      },
-      "created_at": "2026-12-28T02:02:39Z",
-      "payload": {
-        "ref": "refs/heads/main",
-        "head": "ae4fab0c1bac81a92a33392ab33af3dc26618839"
       }
     }
   ],
