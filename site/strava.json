@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-31T07:00:56Z",
+  "updated_at": "2027-01-01T07:01:06Z",
   "source": "Published profile Strava widget",
   "source_url": "https://github.com/BrUn3y/Brun3y/blob/master/assets/strava-widget.svg",
   "activities": [
+    {
+      "title": "Afternoon weight training",
+      "type": "Workout",
+      "date_label": "Dec 31, 2026",
+      "duration": "48m 30s",
+      "moving_time_seconds": 2910,
+      "distance_km": null,
+      "heart_rate": "144 bpm",
+      "calories": "490 kcal"
+    },
     {
       "title": "Workout",
       "type": "Workout",
@@ -52,21 +62,11 @@
       "distance_km": null,
       "heart_rate": "141 bpm",
       "calories": "490 kcal"
-    },
-    {
-      "title": "Workout",
-      "type": "Workout",
-      "date_label": "Dec 24, 2026",
-      "duration": "1h 10m",
-      "moving_time_seconds": 4200,
-      "distance_km": null,
-      "heart_rate": "148 bpm",
-      "calories": "733 kcal"
     }
   ],
   "summary": {
     "activity_count": 6,
     "distance_km": 0,
-    "moving_time_seconds": 22140
+    "moving_time_seconds": 20850
   }
 }

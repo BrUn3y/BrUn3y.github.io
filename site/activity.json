@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:02:04.345077+00:00",
+  "updated_at": "2027-01-01T15:20:29.361114+00:00",
   "events": [
     {
       "id": "25592583470",
@@ -47,6 +47,18 @@
       }
     },
     {
+      "id": "32011696199",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/Brun3y"
+      },
+      "created_at": "2026-12-31T07:01:00Z",
+      "payload": {
+        "ref": "refs/heads/master",
+        "head": "65e98b81205ddb5974087cd43a28bd80c016fb38"
+      }
+    },
+    {
       "id": "31945028724",
       "type": "PushEvent",
       "repo": {
@@ -83,6 +95,19 @@
         "pull_request": {
           "number": 2
         }
+      }
+    },
+    {
+      "id": "32012929837",
+      "type": "CreateEvent",
+      "repo": {
+        "name": "BrUn3y/charmwave"
+      },
+      "created_at": "2026-12-30T23:30:19Z",
+      "payload": {
+        "ref": "hito-1-plan-y-sonda",
+        "ref_type": "branch",
+        "description": "CharmWave: talk to your AI assistant from your Huawei Watch GT 6 Pro — voice in, text out, animated companion on your wrist"
       }
     },
     {
@@ -567,36 +592,6 @@
       "payload": {
         "ref": "refs/heads/main",
         "head": "eaa5f06b90c819d5acd8fa7e4b650ed2fcd14cbb"
-      }
-    },
-    {
-      "id": "25351385881",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-29T19:38:14Z",
-      "payload": {
-        "action": "merged",
-        "number": 6,
-        "pull_request": {
-          "number": 6
-        }
-      }
-    },
-    {
-      "id": "25351369365",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-29T19:38:05Z",
-      "payload": {
-        "action": "opened",
-        "number": 6,
-        "pull_request": {
-          "number": 6
-        }
       }
     },
     {
