@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:20:29.361114+00:00",
+  "updated_at": "2027-01-02T02:01:14.538085+00:00",
   "events": [
     {
       "id": "25592583470",
@@ -14,6 +14,18 @@
           "number": 56,
           "title": "chore(deps-dev): bump the report-assets-compatible group across 1 directory with 3 updates"
         }
+      }
+    },
+    {
+      "id": "32097682222",
+      "type": "PushEvent",
+      "repo": {
+        "name": "BrUn3y/qiskit_lab"
+      },
+      "created_at": "2026-12-31T16:19:18Z",
+      "payload": {
+        "ref": "refs/heads/dependabot/npm_and_yarn/tools/report-assets/report-assets-compatible-d9c8d30cb7",
+        "head": "0b9eb51c562f22b1a3ace3089295a375b9b1625a"
       }
     },
     {
@@ -536,21 +548,6 @@
       "created_at": "2026-12-29T20:35:45Z",
       "payload": {
         "action": "merged",
-        "number": 7,
-        "pull_request": {
-          "number": 7
-        }
-      }
-    },
-    {
-      "id": "25357485781",
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "BrUn3y/huawei-watch-realtime"
-      },
-      "created_at": "2026-12-29T20:35:17Z",
-      "payload": {
-        "action": "opened",
         "number": 7,
         "pull_request": {
           "number": 7
